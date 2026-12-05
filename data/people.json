@@ -6,7 +6,8 @@
     "pt": "Arquitetura, HPC e memória",
     "en": "Architecture, HPC and memory",
     "photo": "img/people/marco.webp",
-    "email": "mazalves@inf.ufpr.br"
+    "email": "mazalves@inf.ufpr.br",
+    "dblp_pid": "47/7939"
   },
   {
     "name": "Luiz Carlos Pessoa Albini",
@@ -15,7 +16,8 @@
     "pt": "Segurança, redes e IoT",
     "en": "Security, networks and IoT",
     "photo": "img/people/albini.webp",
-    "email": "albini@inf.ufpr.br"
+    "email": "albini@inf.ufpr.br",
+    "dblp_pid": "78/5871"
   },
   {
     "name": "Daniel Alfonso Gonçalves de Oliveira",
@@ -24,7 +26,8 @@
     "pt": "Confiabilidade, compiladores e HPC",
     "en": "Reliability, compilers and HPC",
     "photo": "img/people/daniel.webp",
-    "email": "dagoliveira@inf.ufpr.br"
+    "email": "dagoliveira@inf.ufpr.br",
+    "dblp_pid": "121/1932"
   },
   {
     "name": "Simone Dominico",
@@ -33,6 +36,7 @@
     "pt": "Banco de dados, HPC e ciência de dados",
     "en": "Databases, HPC and data science",
     "photo": "img/people/simone.webp",
-    "email": "simone@inf.ufpr.br"
+    "email": "simone@inf.ufpr.br",
+    "dblp_pid": "199/2468"
   }
 ]

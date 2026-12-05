@@ -1,0 +1,19 @@
+{{ $pt := eq .Page.Language.Lang "pt" }}
+{{ $people := .Site.Data.people }}
+<div class="pub-profiles"><strong>{{ if $pt }}Perfis no DBLP{{ else }}DBLP profiles{{ end }}</strong><ul>{{ range $people }}<li><a href="https://dblp.org/pid/{{ .dblp_pid }}.html">{{ .name }} ↗</a></li>{{ end }}</ul></div>
+{{ with .Site.Data.publications }}
+{{ $items := .items }}
+<p class="pub-meta">{{ if $pt }}Última consulta ao DBLP{{ else }}Last DBLP retrieval{{ end }}: {{ .updated }} (UTC) · {{ len $items }} {{ if $pt }}registros{{ else }}records{{ end }}</p>
+<div class="pub-filters" id="pub-filters" hidden>
+<label>{{ if $pt }}Buscar{{ else }}Search{{ end }}<input id="pub-search" type="search" placeholder="{{ if $pt }}Título, autor, veículo{{ else }}Title, author, venue{{ end }}"></label>
+<label>{{ if $pt }}Docente{{ else }}Faculty{{ end }}<select id="pub-faculty"><option value="">{{ if $pt }}Todos{{ else }}All{{ end }}</option>{{ range $people }}<option value="{{ .dblp_pid }}">{{ .name }}</option>{{ end }}</select></label>
+<label>{{ if $pt }}Ano{{ else }}Year{{ end }}<select id="pub-year"><option value="">{{ if $pt }}Todos{{ else }}All{{ end }}</option>{{ range .years }}<option value="{{ . }}">{{ . }}</option>{{ end }}</select></label>
+<label>{{ if $pt }}Tipo{{ else }}Type{{ end }}<select id="pub-kind"><option value="">{{ if $pt }}Todos{{ else }}All{{ end }}</option>{{ range .kinds }}<option value="{{ . }}">{{ partial "publication-kind.html" (dict "kind" . "pt" $pt) }}</option>{{ end }}</select></label>
+</div>
+<p id="pub-count" aria-live="polite"></p>
+{{ range $year := .years }}
+<section class="pub-year"><h2>{{ $year }}</h2><ol class="pub-list">
+{{ range where $items "year" $year }}<li class="pub-entry" data-year="{{ .year }}" data-kind="{{ .kind }}" data-faculty="{{ delimit .faculty " " }}"><strong>{{ .title }}</strong><div>{{ delimit .authors ", " }}</div><div class="pub-meta">{{ .venue }} · {{ .year }} · {{ partial "publication-kind.html" (dict "kind" .kind "pt" $pt) }}</div><div><a href="{{ .url }}">DBLP ↗</a>{{ with .doi }} · <a href="{{ . }}">DOI ↗</a>{{ end }}</div></li>{{ end }}
+</ol></section>{{ end }}
+<script src="{{ "js/publications.js" | relURL }}" defer></script>
+{{ else }}<p>{{ if $pt }}A lista consolidada estará disponível após a primeira consulta automática ao DBLP.{{ else }}The consolidated list will be available after the first automatic DBLP retrieval.{{ end }}</p>{{ end }}

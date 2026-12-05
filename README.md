@@ -27,3 +27,7 @@ Retratos aprovados em WebP 800 × 1200, armazenados em static/img/people. Imagen
 ## Versão 5
 Notícias removidas nos dois idiomas. Faça parte e Contato reformulados. E-mails em data/people.json, reutilizados pelo shortcode facultycontacts. Mapa Google Maps exige internet; há link externo de alternativa.
 Fontes de contato: https://web.inf.ufpr.br/dinf/?page_id=63 e https://www.inf.ufpr.br/.
+
+### Publicações automáticas (DBLP)
+
+`data/people.json` contém os PIDs dos docentes. `python3 scripts/update_publications.py` baixa apenas os quatro XMLs individuais, consolida registros pela chave DBLP e gera `data/publications.json`. O workflow roda antes de cada build, inclusive às segundas-feiras às 11:23 UTC (08:23 em Curitiba). Se algum download ou parsing falhar, o deploy é interrompido e o site anteriormente publicado permanece online. Para testar localmente, execute o script antes de `hugo server`. A página informa que a lista não é exaustiva nem restrita ao período de vínculo com o grupo.

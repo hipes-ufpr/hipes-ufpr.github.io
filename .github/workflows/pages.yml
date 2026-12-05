@@ -3,6 +3,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: '23 11 * * 1'
 permissions:
   contents: read
   pages: write
@@ -24,6 +26,8 @@ jobs:
           extended: true
       - uses: actions/configure-pages@v5
         id: pages
+      - name: Update publications from DBLP
+        run: python3 scripts/update_publications.py
       - run: hugo --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
       - uses: actions/upload-pages-artifact@v3
         with:

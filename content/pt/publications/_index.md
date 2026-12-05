@@ -2,9 +2,6 @@
 title: "Publicações"
 ---
 
-Consulte a produção científica nos perfis dos pesquisadores. A bibliografia consolidada do grupo será incorporada após revisão de autoria e afiliação.
+Esta lista é gerada automaticamente a partir dos registros bibliográficos dos docentes do HiPES disponíveis no [DBLP](https://dblp.org/). A lista **não é exaustiva**: pode omitir trabalhos recentes ou não indexados e incluir publicações anteriores ao ingresso dos docentes no grupo. Consulte os perfis individuais para mais informações.
 
-- [Marco Antonio Zanata Alves](https://mazalves.github.io/)
-- [Luiz Carlos Pessoa Albini](https://www.inf.ufpr.br/albini/)
-- [Daniel Alfonso Gonçalves de Oliveira](https://www.inf.ufpr.br/dagoliveira/)
-- [Simone Dominico](https://www.inf.ufpr.br/simone/)
+{{< publications >}}

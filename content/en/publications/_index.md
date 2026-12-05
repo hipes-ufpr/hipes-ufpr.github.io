@@ -2,9 +2,6 @@
 title: "Publications"
 ---
 
-Explore publications through the faculty profiles. A consolidated bibliography will be added after authorship and affiliation review.
+This list is automatically generated from the HiPES faculty bibliographic records available in [DBLP](https://dblp.org/). The list **is not exhaustive**: recent or unindexed works may be missing, and publications predating faculty membership in the group may be included. Consult individual profiles for further information.
 
-- [Marco Antonio Zanata Alves](https://mazalves.github.io/)
-- [Luiz Carlos Pessoa Albini](https://www.inf.ufpr.br/albini/)
-- [Daniel Alfonso Gonçalves de Oliveira](https://www.inf.ufpr.br/dagoliveira/)
-- [Simone Dominico](https://www.inf.ufpr.br/simone/)
+{{< publications >}}
