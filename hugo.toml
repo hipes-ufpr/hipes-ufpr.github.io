@@ -34,17 +34,13 @@ name = "Software"
 pageRef = "/software"
 weight = 5
 [[languages.pt.menus.main]]
-name = "Extensão"
-pageRef = "/outreach"
-weight = 6
-[[languages.pt.menus.main]]
 name = "Faça parte"
 pageRef = "/join"
-weight = 7
+weight = 6
 [[languages.pt.menus.main]]
 name = "Contato"
 pageRef = "/contact"
-weight = 8
+weight = 7
 [[languages.en.menus.main]]
 name = "Home"
 pageRef = "/"
@@ -66,17 +62,13 @@ name = "Software"
 pageRef = "/software"
 weight = 5
 [[languages.en.menus.main]]
-name = "Outreach"
-pageRef = "/outreach"
-weight = 6
-[[languages.en.menus.main]]
 name = "Join us"
 pageRef = "/join"
-weight = 7
+weight = 6
 [[languages.en.menus.main]]
 name = "Contact"
 pageRef = "/contact"
-weight = 8
+weight = 7
 
 [markup.goldmark.renderer]
 unsafe = true

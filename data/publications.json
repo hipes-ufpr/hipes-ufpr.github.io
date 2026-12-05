@@ -1,0 +1,3031 @@
+{
+  "updated": "2026-12-05",
+  "years": [
+    2026,
+    2025,
+    2024,
+    2023,
+    2022,
+    2021,
+    2020,
+    2019,
+    2018,
+    2017,
+    2016,
+    2015,
+    2014,
+    2013,
+    2012,
+    2011,
+    2010,
+    2009,
+    2008,
+    2006,
+    2005,
+    2004,
+    2003,
+    2001,
+    2000
+  ],
+  "kinds": [
+    "article",
+    "inproceedings",
+    "misc",
+    "phdthesis",
+    "preprint"
+  ],
+  "items": [
+    {
+      "key": "journals/pacmmod/FilhoAA26",
+      "title": "Discovery of Denial Constraints with Hardware Acceleration.",
+      "year": 2026,
+      "venue": "Proc. ACM Manag. Data",
+      "doi": "https://doi.org/10.1145/3802041",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/pacmmod/FilhoAA26",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Sergio Luiz Marques Filho",
+        "Eduardo Cunha de Almeida",
+        "Marco Antonio Zanata Alves"
+      ]
+    },
+    {
+      "key": "conf/iccS/NetoDPAA26",
+      "title": "High-Throughput Chunk-Based GPU Bitmap Compression for Dense Retrieval Workloads.",
+      "year": 2026,
+      "venue": "ICCS (1)",
+      "doi": "https://doi.org/10.1007/978-3-032-29921-5_39",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/iccS/NetoDPAA26",
+      "faculty": [
+        "199/2468",
+        "47/7939"
+      ],
+      "authors": [
+        "José Pedro de Santana Neto",
+        "Simone Dominico",
+        "Eduardo Henrique Monteiro Pena",
+        "Eduardo Cunha de Almeida",
+        "Marco Antonio Zanata Alves"
+      ]
+    },
+    {
+      "key": "conf/icissp/MatosSA26",
+      "title": "Physical Privacy through Reconfigurable Intelligent Surfaces on Visible Light Communication Systems.",
+      "year": 2026,
+      "venue": "ICISSP (2)",
+      "doi": "https://doi.org/10.5220/0014620700004061",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/icissp/MatosSA26",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Everton Alex Matos",
+        "Lucas Dias Hiera Sampaio",
+        "Luiz Carlos Pessoa Albini"
+      ]
+    },
+    {
+      "key": "conf/amcc/SantosAO26",
+      "title": "PIML-RHC as a Control Method: A Physics-Informed Transformer Policy for Real-Time Eco-Driving.",
+      "year": 2026,
+      "venue": "ACC",
+      "doi": "",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/amcc/SantosAO26",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Arnon Bruno Ventrilho Dos Santos",
+        "Marco Antonio Zanata Alves",
+        "Luiz Eduardo Soares de Oliveira"
+      ]
+    },
+    {
+      "key": "journals/access/MatosSA26",
+      "title": "Reconfigurable Intelligent Surfaces Architectures for Visible Light Communication: Metasurfaces, Mirrors, Liquid Crystals, and Simultaneous Transmission and Reflection: Topical Review.",
+      "year": 2026,
+      "venue": "IEEE Access",
+      "doi": "https://doi.org/10.1109/ACCESS.2026.3702825",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/access/MatosSA26",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Everton Alex Matos",
+        "Lucas Dias Hiera Sampaio",
+        "Luiz Carlos Pessoa Albini"
+      ]
+    },
+    {
+      "key": "conf/sbqs/NetoSRADPT25",
+      "title": "From Complaints to Requirements: Using NLP and QFD to Derive Use Cases for University Academic Management System.",
+      "year": 2025,
+      "venue": "SBQS",
+      "doi": "https://doi.org/10.5753/SBQS.2025.14981",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/sbqs/NetoSRADPT25",
+      "faculty": [
+        "199/2468",
+        "47/7939"
+      ],
+      "authors": [
+        "José Pedro de Santana Neto",
+        "Cleiton Almeida dos Santos",
+        "Jaison Pisa Rezine",
+        "Marco Antonio Zanata Alves",
+        "Simone Dominico",
+        "Leticia Mara Peres",
+        "Eduardo Todt"
+      ]
+    },
+    {
+      "key": "conf/sbbd/RamalhoSLHSDPD25",
+      "title": "Utilização do Apache Superset para Visualização Escalável de Dados Educacionais Públicos: Um Estudo de Caso com o Censo Escola.",
+      "year": 2025,
+      "venue": "SBBD",
+      "doi": "https://doi.org/10.5753/SBBD.2025.247800",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/sbbd/RamalhoSLHSDPD25",
+      "faculty": [
+        "199/2468"
+      ],
+      "authors": [
+        "João Pedro V. Ramalho",
+        "João A. Silveira",
+        "Thales Gabriel C. de Lima",
+        "Mateus S. Herbele",
+        "Josiney de Souza",
+        "Guilherme Alex Derenievicz",
+        "Letícia M. Peres",
+        "Simone Dominico"
+      ]
+    },
+    {
+      "key": "journals/tdsc/OliveiraGBGMR24",
+      "title": "A Systematic Methodology to Compute the Quantum Vulnerability Factors for Quantum Circuits.",
+      "year": 2024,
+      "venue": "IEEE Trans. Dependable Secur. Comput.",
+      "doi": "https://doi.org/10.1109/TDSC.2023.3313934",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/tdsc/OliveiraGBGMR24",
+      "faculty": [
+        "121/1932"
+      ],
+      "authors": [
+        "Daniel Oliveira 0002",
+        "Edoardo Giusto",
+        "Betis Baheri",
+        "Qiang Guan",
+        "Bartolomeo Montrucchio",
+        "Paolo Rech"
+      ]
+    },
+    {
+      "key": "journals/remotesensing/VerdelhoBPCOA24",
+      "title": "Quantitative Precipitation Estimation Using Weather Radar Data and Machine Learning Algorithms for the Southern Region of Brazil.",
+      "year": 2024,
+      "venue": "Remote. Sens.",
+      "doi": "https://doi.org/10.3390/RS16111971",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/remotesensing/VerdelhoBPCOA24",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Fernanda F. Verdelho",
+        "Cesar Beneti",
+        "Luis G. Pavam",
+        "Leonardo Calvetti",
+        "Luiz E. S. Oliveira",
+        "Marco Antonio Zanata Alves"
+      ]
+    },
+    {
+      "key": "conf/sbbd/YamanakaAADPSA24",
+      "title": "Statistical Validation of Column Matching in the Database Schema Evolution of the Brazilian Public School Census.",
+      "year": 2024,
+      "venue": "SBBD",
+      "doi": "https://doi.org/10.5753/SBBD.2024.240840",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/sbbd/YamanakaAADPSA24",
+      "faculty": [
+        "199/2468"
+      ],
+      "authors": [
+        "Muriki G. Yamanaka",
+        "Diogo Henrique de Almeida",
+        "Paulo Ricardo Lisboa de Almeida",
+        "Simone Dominico",
+        "Letícia M. Peres",
+        "Marcos Sfair Sunyé",
+        "Eduardo C. de Almeida"
+      ]
+    },
+    {
+      "key": "journals/corr/abs-2407-09885",
+      "title": "Statistical Validation of Column Matching in the Database Schema Evolution of the Brazilian Public School Census.",
+      "year": 2024,
+      "venue": "CoRR",
+      "doi": "https://doi.org/10.48550/ARXIV.2407.09885",
+      "kind": "preprint",
+      "url": "https://dblp.org/rec/journals/corr/abs-2407-09885",
+      "faculty": [
+        "199/2468"
+      ],
+      "authors": [
+        "Muriki G. Yamanaka",
+        "Diogo Henrique de Almeida",
+        "Paulo R. Lisboa de Almeida",
+        "Simone Dominico",
+        "Letícia M. Peres",
+        "Marcos Sfair Sunyé",
+        "Eduardo C. de Almeida"
+      ]
+    },
+    {
+      "key": "data/10/FurtadoAO23",
+      "title": "#DeOlhoNosCorais: a polygonal annotated dataset to optimize coral monitoring (GitHub).",
+      "year": 2023,
+      "venue": "",
+      "doi": "https://doi.org/10.5281/ZENODO.7501693",
+      "kind": "misc",
+      "url": "https://dblp.org/rec/data/10/FurtadoAO23",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Daniel Pimenta Furtado",
+        "Marco Antonio Zanata Alves",
+        "Luiz Eduardo Soares de Oliveira"
+      ]
+    },
+    {
+      "key": "data/10/FurtadoAO23a",
+      "title": "#DeOlhoNosCorais: a polygonal annotated dataset to optimize coral monitoring (GitHub).",
+      "year": 2023,
+      "venue": "",
+      "doi": "https://doi.org/10.5281/ZENODO.7897923",
+      "kind": "misc",
+      "url": "https://dblp.org/rec/data/10/FurtadoAO23a",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Daniel Pimenta Furtado",
+        "Marco Antonio Zanata Alves",
+        "Luiz Eduardo Soares de Oliveira"
+      ]
+    },
+    {
+      "key": "data/10/OliveiraGBGMR23",
+      "title": "Dataset for A Systematic Methodology to Compute the Quantum Vulnerability Factors for Quantum Circuits.",
+      "year": 2023,
+      "venue": "",
+      "doi": "https://doi.org/10.21227/RNVB-6F83",
+      "kind": "misc",
+      "url": "https://dblp.org/rec/data/10/OliveiraGBGMR23",
+      "faculty": [
+        "121/1932"
+      ],
+      "authors": [
+        "Daniel Oliveira 0002",
+        "Edoardo Giusto",
+        "Betis Baheri",
+        "Qiang Guan",
+        "Bartolomeo Montrucchio",
+        "Paolo Rech"
+      ]
+    },
+    {
+      "key": "conf/icmla/GomesGAA23",
+      "title": "Efficient Prequential AUC-PR Computation.",
+      "year": 2023,
+      "venue": "ICMLA",
+      "doi": "https://doi.org/10.1109/ICMLA58977.2023.00335",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/icmla/GomesGAA23",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "David L. Pereira Gomes",
+        "André Grégio",
+        "Marco Antonio Zanata Alves",
+        "Paulo R. Lisboa de Almeida"
+      ]
+    },
+    {
+      "key": "conf/sbac-pad/SantosKA23",
+      "title": "Improved Computation of Database Operators via Vector Processing Near-Data.",
+      "year": 2023,
+      "venue": "SBAC-PAD",
+      "doi": "https://doi.org/10.1109/SBAC-PAD59825.2023.00010",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/sbac-pad/SantosKA23",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Sairo R. dos Santos",
+        "Tiago Rodrigo Kepe",
+        "Marco A. Z. Alves"
+      ]
+    },
+    {
+      "key": "conf/dexa/DominicoAA23",
+      "title": "NoGar: A Non-cooperative Game for Thread Pinning in Array Databases.",
+      "year": 2023,
+      "venue": "DEXA (1)",
+      "doi": "https://doi.org/10.1007/978-3-031-39847-6_15",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/dexa/DominicoAA23",
+      "faculty": [
+        "199/2468",
+        "47/7939"
+      ],
+      "authors": [
+        "Simone Dominico",
+        "Marco A. Z. Alves",
+        "Eduardo C. de Almeida"
+      ]
+    },
+    {
+      "key": "journals/computing/DominicoAA23",
+      "title": "On the performance limits of thread placement for array databases in non-uniform memory architectures.",
+      "year": 2023,
+      "venue": "Computing",
+      "doi": "https://doi.org/10.1007/S00607-021-01043-4",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/computing/DominicoAA23",
+      "faculty": [
+        "199/2468",
+        "47/7939"
+      ],
+      "authors": [
+        "Simone Dominico",
+        "Eduardo C. de Almeida",
+        "Marco Antonio Zanata Alves"
+      ]
+    },
+    {
+      "key": "journals/integration/SantosFAC23",
+      "title": "Plug N' PIM: An integration strategy for Processing-in-Memory accelerators.",
+      "year": 2023,
+      "venue": "Integr.",
+      "doi": "https://doi.org/10.1016/J.VLSI.2022.09.016",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/integration/SantosFAC23",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Paulo C. Santos 0001",
+        "Bruno E. Forlin",
+        "Marco A. Z. Alves",
+        "Luigi Carro"
+      ]
+    },
+    {
+      "key": "data/10/FurtadoAO22",
+      "title": "#DeOlhoNosCorais: a pixel-wise annotated dataset to optimize coral monitoring (GitHub).",
+      "year": 2022,
+      "venue": "",
+      "doi": "https://doi.org/10.5281/ZENODO.7497254",
+      "kind": "misc",
+      "url": "https://dblp.org/rec/data/10/FurtadoAO22",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Daniel Pimenta Furtado",
+        "Marco Antonio Zanata Alves",
+        "Luiz Eduardo Soares de Oliveira"
+      ]
+    },
+    {
+      "key": "data/10/FurtadoFNIBALO22",
+      "title": "#DeOlhoNosCorais: a polygonal annotated dataset to optimize coral monitoring.",
+      "year": 2022,
+      "venue": "",
+      "doi": "https://doi.org/10.5281/ZENODO.7338208",
+      "kind": "misc",
+      "url": "https://dblp.org/rec/data/10/FurtadoFNIBALO22",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Daniel Pimenta Furtado",
+        "Edson Aparecido Vieira Filho",
+        "Wildna Fernandes do Nascimento",
+        "Kelly Yumi Inagaki",
+        "Jessica Bleuel",
+        "Marco Antonio Zanata Alves",
+        "Guilherme Ortigara Longo",
+        "Luiz Eduardo Soares de Oliveira"
+      ]
+    },
+    {
+      "key": "conf/pdp/SantosMKA22",
+      "title": "Advancing Database System Operators with Near-Data Processing.",
+      "year": 2022,
+      "venue": "PDP",
+      "doi": "https://doi.org/10.1109/PDP55904.2022.00028",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/pdp/SantosMKA22",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Sairo R. dos Santos",
+        "Francis B. Moreira 0001",
+        "Tiago Rodrigo Kepe",
+        "Marco A. Z. Alves"
+      ]
+    },
+    {
+      "key": "conf/ispass/SantosKMSA22",
+      "title": "Advancing Near-Data Processing with Precise Exceptions and Efficient Data Fetching.",
+      "year": 2022,
+      "venue": "ISPASS",
+      "doi": "https://doi.org/10.1109/ISPASS55109.2022.00031",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/ispass/SantosKMSA22",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Sairo R. dos Santos",
+        "Tiago Rodrigo Kepe",
+        "Francis B. Moreira 0001",
+        "Paulo C. Santos 0001",
+        "Marco A. Z. Alves"
+      ]
+    },
+    {
+      "key": "conf/asap/SantosFAC22",
+      "title": "Aggressive Performance Improvement on Processing-in-Memory Devices by Adopting Hugepages.",
+      "year": 2022,
+      "venue": "ASAP",
+      "doi": "https://doi.org/10.1109/ASAP54787.2022.00019",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/asap/SantosFAC22",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Paulo Cesar Santos 0001",
+        "Bruno E. Forlin",
+        "Marco A. Z. Alves",
+        "Luigi Carro"
+      ]
+    },
+    {
+      "key": "journals/compsec/BotacinDCMAGG22",
+      "title": "AntiViruses under the microscope: A hands-on perspective.",
+      "year": 2022,
+      "venue": "Comput. Secur.",
+      "doi": "https://doi.org/10.1016/J.COSE.2021.102500",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/compsec/BotacinDCMAGG22",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Marcus Botacin",
+        "Felipe Duarte Domingues",
+        "Fabrício Ceschin",
+        "Raphael Machnicki",
+        "Marco Antonio Zanata Alves",
+        "Paulo Lício de Geus",
+        "André Grégio"
+      ]
+    },
+    {
+      "key": "journals/cea/ZanellaSA22",
+      "title": "CEIFA: A multi-level anomaly detector for smart farming.",
+      "year": 2022,
+      "venue": "Comput. Electron. Agric.",
+      "doi": "https://doi.org/10.1016/J.COMPAG.2022.107279",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/cea/ZanellaSA22",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Angelita Rettore de Araujo Zanella",
+        "Eduardo da Silva",
+        "Luiz Carlos Pessoa Albini"
+      ]
+    },
+    {
+      "key": "conf/sbesc/CarminEA22",
+      "title": "Comparison of Different Adaptable Cache Bypassing Approaches.",
+      "year": 2022,
+      "venue": "SBESC",
+      "doi": "https://doi.org/10.1109/SBESC56799.2022.9965178",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/sbesc/CarminEA22",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Mariana Carmin",
+        "Leandro Augusto Ensina",
+        "Marco Antonio Zanata Alves"
+      ]
+    },
+    {
+      "key": "journals/mam/CordeiroSMSCA22",
+      "title": "Efficient Machine Learning execution with Near-Data Processing.",
+      "year": 2022,
+      "venue": "Microprocess. Microsyst.",
+      "doi": "https://doi.org/10.1016/J.MICPRO.2022.104435",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/mam/CordeiroSMSCA22",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Aline S. Cordeiro",
+        "Sairo R. dos Santos",
+        "Francis B. Moreira 0001",
+        "Paulo C. Santos 0001",
+        "Luigi Carro",
+        "Marco A. Z. Alves"
+      ]
+    },
+    {
+      "key": "journals/jidm/FrancoDKAAA22",
+      "title": "Evaluation of Hash Join Operations Performance Executing on SDN Switches: A Cost Model Approach.",
+      "year": 2022,
+      "venue": "J. Inf. Data Manag.",
+      "doi": "https://doi.org/10.5753/JIDM.2022.2515",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/jidm/FrancoDKAAA22",
+      "faculty": [
+        "199/2468",
+        "47/7939",
+        "78/5871"
+      ],
+      "authors": [
+        "Marisa S. Franco",
+        "Simone Dominico",
+        "Tiago Rodrigo Kepe",
+        "Luiz Carlos Pessoa Albini",
+        "Eduardo C. de Almeida",
+        "Marco A. Z. Alves"
+      ]
+    },
+    {
+      "key": "journals/eswa/BotacinAOG22",
+      "title": "HEAVEN: A Hardware-Enhanced AntiVirus ENgine to accelerate real-time, signature-based malware detection.",
+      "year": 2022,
+      "venue": "Expert Syst. Appl.",
+      "doi": "https://doi.org/10.1016/J.ESWA.2022.117083",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/eswa/BotacinAOG22",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Marcus Botacin",
+        "Marco Antonio Zanata Alves",
+        "Daniela Oliveira 0001",
+        "André Grégio"
+      ]
+    },
+    {
+      "key": "conf/dsn/OliveiraGDCBGMR22",
+      "title": "QuFI: a Quantum Fault Injector to Measure the Reliability of Qubits and Quantum Circuits.",
+      "year": 2022,
+      "venue": "DSN",
+      "doi": "https://doi.org/10.1109/DSN53405.2022.00025",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/dsn/OliveiraGDCBGMR22",
+      "faculty": [
+        "121/1932"
+      ],
+      "authors": [
+        "Daniel Oliveira 0002",
+        "Edoardo Giusto",
+        "Emanuele Dri",
+        "Nadir Casciola",
+        "Betis Baheri",
+        "Qiang Guan",
+        "Bartolomeo Montrucchio",
+        "Paolo Rech"
+      ]
+    },
+    {
+      "key": "journals/corr/abs-2203-07183",
+      "title": "QuFI: a Quantum Fault Injector to Measure the Reliability of Qubits and Quantum Circuits.",
+      "year": 2022,
+      "venue": "CoRR",
+      "doi": "https://doi.org/10.48550/ARXIV.2203.07183",
+      "kind": "preprint",
+      "url": "https://dblp.org/rec/journals/corr/abs-2203-07183",
+      "faculty": [
+        "121/1932"
+      ],
+      "authors": [
+        "Daniel Oliveira 0002",
+        "Edoardo Giusto",
+        "Emanuele Dri",
+        "Nadir Casciola",
+        "Betis Baheri",
+        "Qiang Guan",
+        "Bartolomeo Montrucchio",
+        "Paolo Rech"
+      ]
+    },
+    {
+      "key": "conf/bigcomp/DiasAA22",
+      "title": "Reducing Hadoop 3.x energy consumption through Energy Efficient Ethernet.",
+      "year": 2022,
+      "venue": "BigComp",
+      "doi": "https://doi.org/10.1109/BIGCOMP54360.2022.00012",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/bigcomp/DiasAA22",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Jorgi Luiz Bolonhezi Dias",
+        "Leandro Batista de Almeida",
+        "Luiz Carlos Pessoa Albini"
+      ]
+    },
+    {
+      "key": "conf/sbesc/SokulskiSSA22",
+      "title": "SAPIVe: Simple AVX to PIM Vectorizer.",
+      "year": 2022,
+      "venue": "SBESC",
+      "doi": "https://doi.org/10.1109/SBESC56799.2022.9964539",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/sbesc/SokulskiSSA22",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Rodrigo M. Sokulski",
+        "Paulo C. Santos 0001",
+        "Sairo R. dos Santos",
+        "Marco A. Z. Alves"
+      ]
+    },
+    {
+      "key": "journals/jsa/ForlinSBAC22",
+      "title": "Sim2PIM: A complete simulation framework for Processing-in-Memory.",
+      "year": 2022,
+      "venue": "J. Syst. Archit.",
+      "doi": "https://doi.org/10.1016/J.SYSARC.2022.102528",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/jsa/ForlinSBAC22",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Bruno E. Forlin",
+        "Paulo C. Santos 0001",
+        "Augusto E. Becker",
+        "Marco A. Z. Alves",
+        "Luigi Carro"
+      ]
+    },
+    {
+      "key": "conf/iccve/PiresPA22",
+      "title": "Supporting Confidentiality and Integrity on V2V Communications.",
+      "year": 2022,
+      "venue": "ICCVE",
+      "doi": "https://doi.org/10.1109/ICCVE52871.2022.9742867",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/iccve/PiresPA22",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Elaine Alves Da Rocha Pires",
+        "Ivan Luiz Pedroso Pires",
+        "Luiz Carlos Pessoa Albini"
+      ]
+    },
+    {
+      "key": "journals/tissec/BotacinMNGA22",
+      "title": "Terminator: A Secure Coprocessor to Accelerate Real-Time AntiViruses Using Inspection Breakpoints.",
+      "year": 2022,
+      "venue": "ACM Trans. Priv. Secur.",
+      "doi": "https://doi.org/10.1145/3494535",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/tissec/BotacinMNGA22",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Marcus Botacin",
+        "Francis B. Moreira 0001",
+        "Philippe O. A. Navaux",
+        "André Grégio",
+        "Marco A. Z. Alves"
+      ]
+    },
+    {
+      "key": "conf/iolts/CasciolaGD0RM22",
+      "title": "Understanding the Impact of Cutting in Quantum Circuits Reliability to Transient Faults.",
+      "year": 2022,
+      "venue": "IOLTS",
+      "doi": "https://doi.org/10.1109/IOLTS56730.2022.9897308",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/iolts/CasciolaGD0RM22",
+      "faculty": [
+        "121/1932"
+      ],
+      "authors": [
+        "Nadir Casciola",
+        "Edoardo Giusto",
+        "Emanuele Dri",
+        "Daniel Oliveira 0002",
+        "Paolo Rech",
+        "Bartolomeo Montrucchio"
+      ]
+    },
+    {
+      "key": "journals/corr/abs-2203-14882",
+      "title": "Vector In Memory Architecture for simple and high efficiency computing.",
+      "year": 2022,
+      "venue": "CoRR",
+      "doi": "https://doi.org/10.48550/ARXIV.2203.14882",
+      "kind": "preprint",
+      "url": "https://dblp.org/rec/journals/corr/abs-2203-14882",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Marco Antonio Zanata Alves",
+        "Sairo R. dos Santos",
+        "Aline S. Cordeiro",
+        "Francis B. Moreira 0001",
+        "Paulo C. Santos 0001",
+        "Luigi Carro"
+      ]
+    },
+    {
+      "key": "conf/iscas/SouzaAZZBS22",
+      "title": "Video Decoder Improvements with Near-Data Speculative Motion Compensation Processing.",
+      "year": 2022,
+      "venue": "ISCAS",
+      "doi": "https://doi.org/10.1109/ISCAS48785.2022.9937683",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/iscas/SouzaAZZBS22",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Garrenlus de Souza",
+        "José Rodrigo Azambuja",
+        "Bruno Zatt",
+        "Marco Antonio Zanata Alves",
+        "Sergio Bampi",
+        "Felipe Sampaio"
+      ]
+    },
+    {
+      "key": "journals/corr/abs-2111-07085",
+      "title": "A Systematic Methodology to Compute the Quantum Vulnerability Factors for Quantum Circuits.",
+      "year": 2021,
+      "venue": "CoRR",
+      "doi": "https://doi.org/10.48550/ARXIV.2111.07085",
+      "kind": "preprint",
+      "url": "https://dblp.org/rec/journals/corr/abs-2111-07085",
+      "faculty": [
+        "121/1932"
+      ],
+      "authors": [
+        "Daniel Oliveira 0002",
+        "Edoardo Giusto",
+        "Betis Baheri",
+        "Qiang Guan",
+        "Bartolomeo Montrucchio",
+        "Paolo Rech"
+      ]
+    },
+    {
+      "key": "journals/ijpp/SantosLMABC21",
+      "title": "Enabling Near-Data Accelerators Adoption by Through Investigation of Datapath Solutions.",
+      "year": 2021,
+      "venue": "Int. J. Parallel Program.",
+      "doi": "https://doi.org/10.1007/S10766-020-00674-Y",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/ijpp/SantosLMABC21",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Paulo C. Santos 0001",
+        "João Paulo Cardoso de Lima",
+        "Rafael Fão de Moura",
+        "Marco A. Z. Alves",
+        "Antonio C. S. Beck",
+        "Luigi Carro"
+      ]
+    },
+    {
+      "key": "phd/lareferencia/Dominico21",
+      "title": "Estratégias de mapeamento de Threads para processamento eficiente de consultas",
+      "year": 2021,
+      "venue": "",
+      "doi": "",
+      "kind": "phdthesis",
+      "url": "https://dblp.org/rec/phd/lareferencia/Dominico21",
+      "faculty": [
+        "199/2468"
+      ],
+      "authors": [
+        "Simone Dominico"
+      ]
+    },
+    {
+      "key": "conf/pdp/CordeiroSM0CA21",
+      "title": "Machine Learning Migration for Efficient Near-Data Processing.",
+      "year": 2021,
+      "venue": "PDP",
+      "doi": "https://doi.org/10.1109/PDP52278.2021.00041",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/pdp/CordeiroSM0CA21",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Aline S. Cordeiro",
+        "Sairo R. dos Santos",
+        "Francis B. Moreira 0001",
+        "Paulo C. Santos 0001",
+        "Luigi Carro",
+        "Marco A. Z. Alves"
+      ]
+    },
+    {
+      "key": "conf/pdp/DominicoAAM21",
+      "title": "Performance Analysis of Array Database Systems in Non-Uniform Memory Architecture.",
+      "year": 2021,
+      "venue": "PDP",
+      "doi": "https://doi.org/10.1109/PDP52278.2021.00034",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/pdp/DominicoAAM21",
+      "faculty": [
+        "199/2468",
+        "47/7939"
+      ],
+      "authors": [
+        "Simone Dominico",
+        "Eduardo C. de Almeida",
+        "Marco A. Z. Alves",
+        "Jorge Augusto Meira"
+      ]
+    },
+    {
+      "key": "conf/sbbd/FrancoDKAAA21",
+      "title": "Processamento Distribuído de Operações Hash Join em Switches Programáveis: Uma Análise via Modelo de Custo.",
+      "year": 2021,
+      "venue": "SBBD",
+      "doi": "https://doi.org/10.5753/SBBD.2021.17882",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/sbbd/FrancoDKAAA21",
+      "faculty": [
+        "199/2468",
+        "47/7939",
+        "78/5871"
+      ],
+      "authors": [
+        "Marisa S. Franco",
+        "Simone Dominico",
+        "Tiago Rodrigo Kepe",
+        "Luiz Carlos Pessoa Albini",
+        "Eduardo C. de Almeida",
+        "Marco A. Z. Alves"
+      ]
+    },
+    {
+      "key": "journals/tjs/OliveiraBDSDNFS21",
+      "title": "Thermal neutrons: a possible threat for supercomputer reliability.",
+      "year": 2021,
+      "venue": "J. Supercomput.",
+      "doi": "https://doi.org/10.1007/S11227-020-03324-9",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/tjs/OliveiraBDSDNFS21",
+      "faculty": [
+        "121/1932"
+      ],
+      "authors": [
+        "Daniel Oliveira 0002",
+        "Sean Blanchard",
+        "Nathan DeBardeleben",
+        "Fernando Fernandes dos Santos",
+        "Gabriel Piscoya Dávila",
+        "Philippe O. A. Navaux",
+        "Andrea Favalli",
+        "Opale Schappert",
+        "Stephen Wender",
+        "Carlo Cazzaniga",
+        "Christopher Frost 0002",
+        "Paolo Rech"
+      ]
+    },
+    {
+      "key": "conf/ijcnn/CavalheiroAB21",
+      "title": "Towards the Overcome of Performance Pitfalls in Data Stream Mining Tools.",
+      "year": 2021,
+      "venue": "IJCNN",
+      "doi": "https://doi.org/10.1109/IJCNN52387.2021.9533375",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/ijcnn/CavalheiroAB21",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Lucca Portes Cavalheiro",
+        "Marco Antonio Zanata Alves",
+        "Jean Paul Barddal"
+      ]
+    },
+    {
+      "key": "conf/dsn/OliveiraBDSDNWC20",
+      "title": "An Overview of the Risk Posed by Thermal Neutrons to the Reliability of Computing Devices.",
+      "year": 2020,
+      "venue": "DSN (Supplements)",
+      "doi": "https://doi.org/10.1109/DSN-S50200.2020.00047",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/dsn/OliveiraBDSDNWC20",
+      "faculty": [
+        "121/1932"
+      ],
+      "authors": [
+        "Daniel Oliveira 0002",
+        "Sean Blanchard",
+        "Nathan DeBardeleben",
+        "Fermando Santos",
+        "Gabriel Piscoya Dávila",
+        "Philippe Olivier Alexandre Navaux",
+        "Stephen Wender",
+        "Carlo Cazzaniga",
+        "Christopher Frost 0002",
+        "Robert C. Baumann",
+        "Paolo Rech"
+      ]
+    },
+    {
+      "key": "conf/wscad/SokulskiCA18a",
+      "title": "Evaluating Cache Line Behavior Predictors for Energy Efficient Processors.",
+      "year": 2020,
+      "venue": "WSCAD (Selected Papers)",
+      "doi": "https://doi.org/10.1007/978-3-030-41050-6_12",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/wscad/SokulskiCA18a",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Rodrigo Machniewicz Sokulski",
+        "Emmanuell Diaz Carreño",
+        "Marco Antonio Zanata Alves"
+      ]
+    },
+    {
+      "key": "journals/ccfthpc/BonaEZNCA20",
+      "title": "Freezing time emulating new and faster devices with virtual machines.",
+      "year": 2020,
+      "venue": "CCF Trans. High Perform. Comput.",
+      "doi": "https://doi.org/10.1007/S42514-020-00023-Y",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/ccfthpc/BonaEZNCA20",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Luis C. E. Bona",
+        "Alessandro Elias",
+        "Andre P. Ziviani",
+        "Ramon Nou",
+        "Toni Cortes",
+        "Marco A. Z. Alves"
+      ]
+    },
+    {
+      "key": "conf/memsys/BotacinGA20",
+      "title": "Near-Memory & In-Memory Detection of Fileless Malware.",
+      "year": 2020,
+      "venue": "MEMSYS",
+      "doi": "https://doi.org/10.1145/3422575.3422775",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/memsys/BotacinGA20",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Marcus Botacin",
+        "André Grégio",
+        "Marco Antonio Zanata Alves"
+      ]
+    },
+    {
+      "key": "journals/array/ZanellaSA20",
+      "title": "Security challenges to smart agriculture: Current state, key issues, and future directions.",
+      "year": 2020,
+      "venue": "Array",
+      "doi": "https://doi.org/10.1016/J.ARRAY.2020.100048",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/array/ZanellaSA20",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Angelita Rettore de Araujo Zanella",
+        "Eduardo da Silva",
+        "Luiz Carlos Pessoa Albini"
+      ]
+    },
+    {
+      "key": "journals/virology/BotacinAG20",
+      "title": "The self modifying code (SMC)-aware processor (SAP): a security look on architectural impact and support.",
+      "year": 2020,
+      "venue": "J. Comput. Virol. Hacking Tech.",
+      "doi": "https://doi.org/10.1007/S11416-020-00348-W",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/virology/BotacinAG20",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Marcus Botacin",
+        "Marco Antonio Zanata Alves",
+        "André Grégio"
+      ]
+    },
+    {
+      "key": "conf/ets/OliveiraBDSDNCF20",
+      "title": "Thermal Neutrons: a Possible Threat for Supercomputers and Safety Critical Applications.",
+      "year": 2020,
+      "venue": "ETS",
+      "doi": "https://doi.org/10.1109/ETS48528.2020.9131597",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/ets/OliveiraBDSDNCF20",
+      "faculty": [
+        "121/1932"
+      ],
+      "authors": [
+        "Daniel Oliveira 0002",
+        "Sean Blanchard",
+        "Nathan DeBardeleben",
+        "Fernando Fernandes dos Santos",
+        "Gabriel Piscoya Dávila",
+        "Philippe O. A. Navaux",
+        "Carlo Cazzaniga",
+        "Christopher Frost 0002",
+        "Robert C. Baumann",
+        "Paolo Rech"
+      ]
+    },
+    {
+      "key": "conf/date/AhmedSLMABC19",
+      "title": "A Compiler for Automatic Selection of Suitable Processing-in-Memory Instructions.",
+      "year": 2019,
+      "venue": "DATE",
+      "doi": "https://doi.org/10.23919/DATE.2019.8714956",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/date/AhmedSLMABC19",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Hameeza Ahmed",
+        "Paulo C. Santos 0001",
+        "João Paulo C. de Lima",
+        "Rafael Fão de Moura",
+        "Marco A. Z. Alves",
+        "Antonio C. S. Beck",
+        "Luigi Carro"
+      ]
+    },
+    {
+      "key": "journals/mam/SantosLMAABC19",
+      "title": "A Technologically Agnostic Framework for Cyber-Physical and IoT Processing-in-Memory-based Systems Simulation.",
+      "year": 2019,
+      "venue": "Microprocess. Microsyst.",
+      "doi": "https://doi.org/10.1016/J.MICPRO.2019.06.002",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/mam/SantosLMAABC19",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Paulo Cesar Santos 0001",
+        "João Paulo C. de Lima",
+        "Rafael Fao de Moura",
+        "Hameeza Ahmed",
+        "Marco A. Z. Alves",
+        "Antonio C. S. Beck",
+        "Luigi Carro"
+      ]
+    },
+    {
+      "key": "conf/sbbd/KepeAA19",
+      "title": "Artigo Visão: Processamento de Banco de Dados em Memória.",
+      "year": 2019,
+      "venue": "SBBD",
+      "doi": "https://doi.org/10.5753/SBBD.2019.8816",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/sbbd/KepeAA19",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Tiago Rodrigo Kepe",
+        "Eduardo C. de Almeida",
+        "Marco A. Z. Alves"
+      ]
+    },
+    {
+      "key": "conf/dexa/KepeAAM19",
+      "title": "Database Processing-in-Memory: A Vision.",
+      "year": 2019,
+      "venue": "DEXA (1)",
+      "doi": "https://doi.org/10.1007/978-3-030-27615-7_32",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/dexa/KepeAAM19",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Tiago Rodrigo Kepe",
+        "Eduardo C. de Almeida",
+        "Marco A. Z. Alves",
+        "Jorge Augusto Meira"
+      ]
+    },
+    {
+      "key": "journals/pvldb/KepeAA19",
+      "title": "Database Processing-in-Memory: An Experimental Study.",
+      "year": 2019,
+      "venue": "Proc. VLDB Endow.",
+      "doi": "https://doi.org/10.14778/3368289.3368298",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/pvldb/KepeAA19",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Tiago Rodrigo Kepe",
+        "Eduardo C. de Almeida",
+        "Marco A. Z. Alves"
+      ]
+    },
+    {
+      "key": "conf/arc/LimaSMABC19",
+      "title": "Exploiting Reconfigurable Vector Processing for Energy-Efficient Computation in 3D-Stacked Memories.",
+      "year": 2019,
+      "venue": "ARC",
+      "doi": "https://doi.org/10.1007/978-3-030-17227-5_19",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/arc/LimaSMABC19",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "João Paulo C. de Lima",
+        "Paulo C. Santos 0001",
+        "Rafael Fao de Moura",
+        "Marco A. Z. Alves",
+        "Antonio C. S. Beck",
+        "Luigi Carro"
+      ]
+    },
+    {
+      "key": "conf/date/DavilaONR19",
+      "title": "Identifying the Most Reliable Collaborative Workload Distribution in Heterogeneous Devices.",
+      "year": 2019,
+      "venue": "DATE",
+      "doi": "https://doi.org/10.23919/DATE.2019.8715107",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/date/DavilaONR19",
+      "faculty": [
+        "121/1932"
+      ],
+      "authors": [
+        "Gabriel Piscoya Davila",
+        "Daniel Oliveira 0002",
+        "Philippe O. A. Navaux",
+        "Paolo Rech"
+      ]
+    },
+    {
+      "key": "conf/pdp/DavilaONR19",
+      "title": "Impact of Workload Distribution on Energy Consumption, Performance, and Reliability of Heterogeneous Devices.",
+      "year": 2019,
+      "venue": "PDP",
+      "doi": "https://doi.org/10.1109/EMPDP.2019.8671585",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/pdp/DavilaONR19",
+      "faculty": [
+        "121/1932"
+      ],
+      "authors": [
+        "Gabriel Piscoya Davila",
+        "Daniel Oliveira 0002",
+        "Philippe O. A. Navaux",
+        "Paolo Rech"
+      ]
+    },
+    {
+      "key": "conf/dft/OliveiraNR19",
+      "title": "Increasing the Efficiency and Efficacy of Selective-Hardening for Parallel Applications.",
+      "year": 2019,
+      "venue": "DFT",
+      "doi": "https://doi.org/10.1109/DFT.2019.8875300",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/dft/OliveiraNR19",
+      "faculty": [
+        "121/1932"
+      ],
+      "authors": [
+        "Daniel Oliveira 0002",
+        "Philippe O. A. Navaux",
+        "Paolo Rech"
+      ]
+    },
+    {
+      "key": "conf/ispdc/CarrenoADRN19",
+      "title": "Multi-phased Task Placement of HPC Applications in the Cloud.",
+      "year": 2019,
+      "venue": "ISPDC",
+      "doi": "https://doi.org/10.1109/ISPDC.2019.00023",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/ispdc/CarrenoADRN19",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Emmanuell D. Carreño",
+        "Marco A. Z. Alves",
+        "Matthias Diener",
+        "Eduardo Roloff",
+        "Philippe Olivier Alexandre Navaux"
+      ]
+    },
+    {
+      "key": "conf/hpca/SantosLOLR19",
+      "title": "Reliability Evaluation of Mixed-Precision Architectures.",
+      "year": 2019,
+      "venue": "HPCA",
+      "doi": "https://doi.org/10.1109/HPCA.2019.00041",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/hpca/SantosLOLR19",
+      "faculty": [
+        "121/1932"
+      ],
+      "authors": [
+        "Fernando Fernandes dos Santos",
+        "Caio B. Lunardi",
+        "Daniel Oliveira 0002",
+        "Fabiano Libano",
+        "Paolo Rech"
+      ]
+    },
+    {
+      "key": "conf/samos/MouraSLABC19",
+      "title": "Skipping CNN Convolutions Through Efficient Memoization.",
+      "year": 2019,
+      "venue": "SAMOS",
+      "doi": "https://doi.org/10.1007/978-3-030-27562-4_5",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/samos/MouraSLABC19",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Rafael Fão de Moura",
+        "Paulo C. Santos 0001",
+        "João Paulo C. de Lima",
+        "Marco A. Z. Alves",
+        "Antonio C. S. Beck",
+        "Luigi Carro"
+      ]
+    },
+    {
+      "key": "conf/cf/MoreiraON19",
+      "title": "SPADA: a statistical program attack detection analysis.",
+      "year": 2019,
+      "venue": "CF",
+      "doi": "https://doi.org/10.1145/3310273.3321557",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/cf/MoreiraON19",
+      "faculty": [
+        "121/1932"
+      ],
+      "authors": [
+        "Francis B. Moreira 0001",
+        "Daniel A. G. de Oliveira",
+        "Philippe O. A. Navaux"
+      ]
+    },
+    {
+      "key": "conf/recosoc/BotacinGCSCGGA19",
+      "title": "The AV says: Your Hardware Definitions Were Updated!",
+      "year": 2019,
+      "venue": "ReCoSoC",
+      "doi": "https://doi.org/10.1109/RECOSOC48741.2019.9034972",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/recosoc/BotacinGCSCGGA19",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Marcus Botacin",
+        "Lucas Galante",
+        "Fabricio Ceschin",
+        "Paulo C. Santos 0001",
+        "Luigi Carro",
+        "Paulo Lício de Geus",
+        "André Grégio",
+        "Marco A. Z. Alves"
+      ]
+    },
+    {
+      "key": "journals/ijguc/RighiRNCAP19",
+      "title": "Towards providing middleware-level proactive resource reorganisation for elastic HPC applications in the cloud.",
+      "year": 2019,
+      "venue": "Int. J. Grid Util. Comput.",
+      "doi": "https://doi.org/10.1504/IJGUC.2019.097220",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/ijguc/RighiRNCAP19",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Rodrigo da Rosa Righi",
+        "Vinicius Facco Rodrigues",
+        "Igor Fontana De Nardin",
+        "Cristiano André da Costa",
+        "Marco Antonio Zanata Alves",
+        "Maurício Aronne Pillon"
+      ]
+    },
+    {
+      "key": "journals/dafes/PiresAA19",
+      "title": "Trace-driven and processing time extensions for Noxim simulator.",
+      "year": 2019,
+      "venue": "Des. Autom. Embed. Syst.",
+      "doi": "https://doi.org/10.1007/S10617-018-09218-7",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/dafes/PiresAA19",
+      "faculty": [
+        "47/7939",
+        "78/5871"
+      ],
+      "authors": [
+        "Ivan Luiz Pedroso Pires",
+        "Marco Antonio Zanata Alves",
+        "Luiz Carlos Pessoa Albini"
+      ]
+    },
+    {
+      "key": "conf/icde/DominicoAMA18",
+      "title": "An Elastic Multi-Core Allocation Mechanism for Database Systems.",
+      "year": 2018,
+      "venue": "ICDE",
+      "doi": "https://doi.org/10.1109/ICDE.2018.00050",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/icde/DominicoAMA18",
+      "faculty": [
+        "199/2468",
+        "47/7939"
+      ],
+      "authors": [
+        "Simone Dominico",
+        "Eduardo C. de Almeida",
+        "Jorge Augusto Meira",
+        "Marco Antonio Zanata Alves"
+      ]
+    },
+    {
+      "key": "conf/dsn/FratinOLSRR18",
+      "title": "Code-Dependent and Architecture-Dependent Reliability Behaviors.",
+      "year": 2018,
+      "venue": "DSN",
+      "doi": "https://doi.org/10.1109/DSN.2018.00015",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/dsn/FratinOLSRR18",
+      "faculty": [
+        "121/1932"
+      ],
+      "authors": [
+        "Vinicius Fratin",
+        "Daniel Oliveira 0002",
+        "Caio B. Lunardi",
+        "Fernando Santos 0001",
+        "Gennaro Severino Rodrigues",
+        "Paolo Rech"
+      ]
+    },
+    {
+      "key": "conf/cf/LimaSABC18",
+      "title": "Design space exploration for PIM architectures in 3D-stacked memories.",
+      "year": 2018,
+      "venue": "CF",
+      "doi": "https://doi.org/10.1145/3203217.3203280",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/cf/LimaSABC18",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "João Paulo C. de Lima",
+        "Paulo C. Santos 0001",
+        "Marco A. Z. Alves",
+        "Antonio C. S. Beck",
+        "Luigi Carro"
+      ]
+    },
+    {
+      "key": "journals/mr/FratinONCR18",
+      "title": "Energy-Delay-FIT Product to compare processors and algorithm implementations.",
+      "year": 2018,
+      "venue": "Microelectron. Reliab.",
+      "doi": "https://doi.org/10.1016/J.MICROREL.2018.03.019",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/mr/FratinONCR18",
+      "faculty": [
+        "121/1932"
+      ],
+      "authors": [
+        "Vinicius Fratin",
+        "Daniel Oliveira 0002",
+        "Philippe O. A. Navaux",
+        "Luigi Carro",
+        "Paolo Rech"
+      ]
+    },
+    {
+      "key": "conf/sbesc/SokulskiCA18",
+      "title": "Evaluating Dead Line Predictors Efficiency with Drowsy Technique.",
+      "year": 2018,
+      "venue": "SBESC",
+      "doi": "https://doi.org/10.1109/SBESC.2018.00046",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/sbesc/SokulskiCA18",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Rodrigo M. Sokulski",
+        "Emmanuell D. Carreño",
+        "Marco A. Z. Alves"
+      ]
+    },
+    {
+      "key": "conf/esweek/SantosLMAABC18",
+      "title": "Exploring IoT platform with technologically agnostic processing-in-memory framework.",
+      "year": 2018,
+      "venue": "INTESA@ESWEEK",
+      "doi": "https://doi.org/10.1145/3285017.3285020",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/esweek/SantosLMAABC18",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Paulo Cesar Santos 0001",
+        "João Paulo C. de Lima",
+        "Rafael Fão de Moura",
+        "Hameeza Ahmed",
+        "Marco A. Z. Alves",
+        "Antonio C. S. Beck",
+        "Luigi Carro"
+      ]
+    },
+    {
+      "key": "conf/mascots/BonaEZCNA18",
+      "title": "Freezing Time: A New Approach for Emulating Fast Storage Devices Using VM.",
+      "year": 2018,
+      "venue": "MASCOTS",
+      "doi": "https://doi.org/10.1109/MASCOTS.2018.00010",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/mascots/BonaEZCNA18",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Luis C. E. Bona",
+        "Alessandro Elias",
+        "Andre P. Ziviani",
+        "Toni Cortes",
+        "Ramon Nou",
+        "Marco A. Z. Alves"
+      ]
+    },
+    {
+      "key": "conf/date/TomeSCAA18",
+      "title": "HIPE: HMC instruction predication extension applied on database processing.",
+      "year": 2018,
+      "venue": "DATE",
+      "doi": "https://doi.org/10.23919/DATE.2018.8342015",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/date/TomeSCAA18",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Diego G. Tomé",
+        "Paulo C. Santos 0001",
+        "Luigi Carro",
+        "Eduardo C. de Almeida",
+        "Marco A. Z. Alves"
+      ]
+    },
+    {
+      "key": "conf/wscad/SokulskiCA18",
+      "title": "Introducing Drowsy Technique to Cache Line Usage Predictors.",
+      "year": 2018,
+      "venue": "WSCAD",
+      "doi": "https://doi.org/10.1109/WSCAD.2018.00047",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/wscad/SokulskiCA18",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Rodrigo M. Sokulski",
+        "Emmanuell D. Carreño",
+        "Marco A. Z. Alves"
+      ]
+    },
+    {
+      "key": "conf/vldb/Dominico18",
+      "title": "Multi-Core Allocation Model for Database Systems.",
+      "year": 2018,
+      "venue": "PhD@VLDB",
+      "doi": "",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/vldb/Dominico18",
+      "faculty": [
+        "199/2468"
+      ],
+      "authors": [
+        "Simone Dominico"
+      ]
+    },
+    {
+      "key": "conf/vldb/TomeKAA18",
+      "title": "Near-Data Filters: Taking Another Brick from the Memory Wall.",
+      "year": 2018,
+      "venue": "ADMS@VLDB",
+      "doi": "",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/vldb/TomeKAA18",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Diego G. Tomé",
+        "Tiago Rodrigo Kepe",
+        "Marco A. Z. Alves",
+        "Eduardo C. de Almeida"
+      ]
+    },
+    {
+      "key": "conf/sbac-pad/OliveiraMRN18",
+      "title": "Predicting the Reliability Behavior of HPC Applications.",
+      "year": 2018,
+      "venue": "SBAC-PAD",
+      "doi": "https://doi.org/10.1109/CAHPC.2018.8645856",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/sbac-pad/OliveiraMRN18",
+      "faculty": [
+        "121/1932"
+      ],
+      "authors": [
+        "Daniel Oliveira 0002",
+        "Francis Birck Moreira",
+        "Paolo Rech",
+        "Philippe Olivier Alexandre Navaux"
+      ]
+    },
+    {
+      "key": "conf/date/SantosOLACB18",
+      "title": "Processing in 3D memories to speed up operations on complex data structures.",
+      "year": 2018,
+      "venue": "DATE",
+      "doi": "https://doi.org/10.23919/DATE.2018.8342135",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/date/SantosOLACB18",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Paulo C. Santos 0001",
+        "Geraldo F. Oliveira",
+        "João Paulo C. de Lima",
+        "Marco A. Z. Alves",
+        "Luigi Carro",
+        "Antonio C. S. Beck"
+      ]
+    },
+    {
+      "key": "conf/vts/SekaninaVBTROFC18",
+      "title": "Special session: How approximate computing impacts verification, test and reliability.",
+      "year": 2018,
+      "venue": "VTS",
+      "doi": "https://doi.org/10.1109/VTS.2018.8368628",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/vts/SekaninaVBTROFC18",
+      "faculty": [
+        "121/1932"
+      ],
+      "authors": [
+        "Lukás Sekanina",
+        "Zdenek Vasícek",
+        "Alberto Bosio",
+        "Marcello Traiola",
+        "Paolo Rech",
+        "Daniel Oliveira 0002",
+        "Fernando Fernandes 0001",
+        "Stefano Di Carlo"
+      ]
+    },
+    {
+      "key": "conf/iscc/GrecaA18",
+      "title": "TruMan: Trust Management for Vehicular Networks.",
+      "year": 2018,
+      "venue": "ISCC",
+      "doi": "https://doi.org/10.1109/ISCC.2018.8538683",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/iscc/GrecaA18",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Renan Greca",
+        "Luiz Carlos Pessoa Albini"
+      ]
+    },
+    {
+      "key": "conf/samos/OliveiraSAC17",
+      "title": "A generic processing in memory cycle accurate simulator under hybrid memory cube architecture.",
+      "year": 2017,
+      "venue": "SAMOS",
+      "doi": "https://doi.org/10.1109/SAMOS.2017.8344611",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/samos/OliveiraSAC17",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Geraldo F. Oliveira",
+        "Paulo C. Santos 0001",
+        "Marco A. Z. Alves",
+        "Luigi Carro"
+      ]
+    },
+    {
+      "key": "conf/damon/DominicoAM17",
+      "title": "A PetriNet mechanism for OLAP in NUMA.",
+      "year": 2017,
+      "venue": "DaMoN",
+      "doi": "https://doi.org/10.1145/3076113.3076121",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/damon/DominicoAM17",
+      "faculty": [
+        "199/2468"
+      ],
+      "authors": [
+        "Simone Dominico",
+        "Eduardo Cunha de Almeida",
+        "Jorge Augusto Meira"
+      ]
+    },
+    {
+      "key": "journals/ijwin/ZanellaA17",
+      "title": "A Reed-Solomon Based Method to Improve Message Delivery in Delay Tolerant Networks.",
+      "year": 2017,
+      "venue": "Int. J. Wirel. Inf. Networks",
+      "doi": "https://doi.org/10.1007/S10776-017-0345-4",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/ijwin/ZanellaA17",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Angelita Rettore de Araujo Zanella",
+        "Luiz Carlos Pessoa Albini"
+      ]
+    },
+    {
+      "key": "journals/csur/DienerCANK17",
+      "title": "Affinity-Based Thread and Data Mapping in Shared Memory Systems.",
+      "year": 2017,
+      "venue": "ACM Comput. Surv.",
+      "doi": "https://doi.org/10.1145/3006385",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/csur/DienerCANK17",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Matthias Diener",
+        "Eduardo H. M. Cruz",
+        "Marco A. Z. Alves",
+        "Philippe O. A. Navaux",
+        "Israel Koren"
+      ]
+    },
+    {
+      "key": "conf/cf/OliveiraFNKR17",
+      "title": "CAROL-FI: an Efficient Fault-Injection Tool for Vulnerability Evaluation of Modern HPC Parallel Accelerators.",
+      "year": 2017,
+      "venue": "Conf. Computing Frontiers",
+      "doi": "https://doi.org/10.1145/3075564.3075598",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/cf/OliveiraFNKR17",
+      "faculty": [
+        "121/1932"
+      ],
+      "authors": [
+        "Daniel Oliveira 0002",
+        "Vinicius Fratin",
+        "Philippe Olivier Alexandre Navaux",
+        "Israel Koren",
+        "Paolo Rech"
+      ]
+    },
+    {
+      "key": "conf/sc/OliveiraPDBQKNR17",
+      "title": "Experimental and analytical study of Xeon Phi reliability.",
+      "year": 2017,
+      "venue": "SC",
+      "doi": "https://doi.org/10.1145/3126908.3126960",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/sc/OliveiraPDBQKNR17",
+      "faculty": [
+        "121/1932"
+      ],
+      "authors": [
+        "Daniel Oliveira 0002",
+        "Laércio Lima Pilla",
+        "Nathan DeBardeleben",
+        "Sean Blanchard",
+        "Heather Quinn",
+        "Israel Koren",
+        "Philippe O. A. Navaux",
+        "Paolo Rech"
+      ]
+    },
+    {
+      "key": "conf/iess/SantosAC15",
+      "title": "HMC and DDR Performance Trade-offs.",
+      "year": 2017,
+      "venue": "IESS",
+      "doi": "https://doi.org/10.1007/978-3-319-90023-0_13",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/iess/SantosAC15",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Paulo C. Santos 0001",
+        "Marco A. Z. Alves",
+        "Luigi Carro"
+      ]
+    },
+    {
+      "key": "conf/arc/OliveiraSAC17",
+      "title": "NIM: An HMC-Based Machine for Neuron Computation.",
+      "year": 2017,
+      "venue": "ARC",
+      "doi": "https://doi.org/10.1007/978-3-319-56258-2_3",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/arc/OliveiraSAC17",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Geraldo F. Oliveira",
+        "Paulo C. Santos 0001",
+        "Marco A. Z. Alves",
+        "Luigi Carro"
+      ]
+    },
+    {
+      "key": "conf/date/SantosOTAAC17",
+      "title": "Operand size reconfiguration for big data processing in memory.",
+      "year": 2017,
+      "venue": "DATE",
+      "doi": "https://doi.org/10.23919/DATE.2017.7927081",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/date/SantosOTAAC17",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Paulo C. Santos 0001",
+        "Geraldo F. Oliveira",
+        "Diego G. Tomé",
+        "Marco A. Z. Alves",
+        "Eduardo C. de Almeida",
+        "Luigi Carro"
+      ]
+    },
+    {
+      "key": "conf/cf/DienerCABN17",
+      "title": "Optimizing memory affinity with a hybrid compiler/OS approach.",
+      "year": 2017,
+      "venue": "Conf. Computing Frontiers",
+      "doi": "https://doi.org/10.1145/3075564.3075566",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/cf/DienerCABN17",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Matthias Diener",
+        "Eduardo H. M. Cruz",
+        "Marco A. Z. Alves",
+        "Edson Borin",
+        "Philippe O. A. Navaux"
+      ]
+    },
+    {
+      "key": "conf/hpca/OliveiraPHFFLCN17",
+      "title": "Radiation-Induced Error Criticality in Modern HPC Parallel Accelerators.",
+      "year": 2017,
+      "venue": "HPCA",
+      "doi": "https://doi.org/10.1109/HPCA.2017.41",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/hpca/OliveiraPHFFLCN17",
+      "faculty": [
+        "121/1932"
+      ],
+      "authors": [
+        "Daniel Alfonso Gonçalves de Oliveira",
+        "Laércio Lima Pilla",
+        "Mauricio Hanzich",
+        "Vinicius Fratin",
+        "Fernando Fernandes 0001",
+        "Caio B. Lunardi",
+        "José María Cela",
+        "Philippe Olivier Alexandre Navaux",
+        "Luigi Carro",
+        "Paolo Rech"
+      ]
+    },
+    {
+      "key": "conf/sbesc/PiresAA17",
+      "title": "Trace-Driven Extension for Noxim Simulator.",
+      "year": 2017,
+      "venue": "SBESC",
+      "doi": "https://doi.org/10.1109/SBESC.2017.20",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/sbesc/PiresAA17",
+      "faculty": [
+        "47/7939",
+        "78/5871"
+      ],
+      "authors": [
+        "Ivan Luiz Pedroso Pires",
+        "Marco Antonio Zanata Alves",
+        "Luiz Carlos Pessoa Albini"
+      ]
+    },
+    {
+      "key": "journals/pc/MoreiraADNK16",
+      "title": "A dynamic block-level execution profiler.",
+      "year": 2016,
+      "venue": "Parallel Comput.",
+      "doi": "https://doi.org/10.1016/J.PARCO.2016.01.010",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/pc/MoreiraADNK16",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Francis B. Moreira 0001",
+        "Marco A. Z. Alves",
+        "Matthias Diener",
+        "Philippe O. A. Navaux",
+        "Israel Koren"
+      ]
+    },
+    {
+      "key": "conf/pdp/DienerCAN16",
+      "title": "Communication in Shared Memory: Concepts, Definitions, and Efficient Detection.",
+      "year": 2016,
+      "venue": "PDP",
+      "doi": "https://doi.org/10.1109/PDP.2016.16",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/pdp/DienerCAN16",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Matthias Diener",
+        "Eduardo Henrique Molina da Cruz",
+        "Marco A. Z. Alves",
+        "Philippe O. A. Navaux"
+      ]
+    },
+    {
+      "key": "journals/tc/OliveiraPSR16",
+      "title": "Evaluation and Mitigation of Radiation-Induced Soft Errors in Graphics Processing Units.",
+      "year": 2016,
+      "venue": "IEEE Trans. Computers",
+      "doi": "https://doi.org/10.1109/TC.2015.2444855",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/tc/OliveiraPSR16",
+      "faculty": [
+        "121/1932"
+      ],
+      "authors": [
+        "Daniel Alfonso Gonçalves de Oliveira",
+        "Laércio Lima Pilla",
+        "Thiago Santini",
+        "Paolo Rech"
+      ]
+    },
+    {
+      "key": "conf/pdp/SantosADCN16",
+      "title": "Exploring Cache Size and Core Count Tradeoffs in Systems with Reduced Memory Access Latency.",
+      "year": 2016,
+      "venue": "PDP",
+      "doi": "https://doi.org/10.1109/PDP.2016.55",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/pdp/SantosADCN16",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Paulo C. Santos 0001",
+        "Marco A. Z. Alves",
+        "Matthias Diener",
+        "Luigi Carro",
+        "Philippe O. A. Navaux"
+      ]
+    },
+    {
+      "key": "conf/mass/AndradeA16",
+      "title": "Fully Distributed Public Key Management through Digital Signature Chains for Delay and Disrupt Tolerant Networks.",
+      "year": 2016,
+      "venue": "MASS",
+      "doi": "https://doi.org/10.1109/MASS.2016.047",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/mass/AndradeA16",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Diogo de Andrade",
+        "Luiz Carlos Pessoa Albini"
+      ]
+    },
+    {
+      "key": "journals/tpds/DienerCANBH16",
+      "title": "Kernel-Based Thread and Data Mapping for Improved Memory Affinity.",
+      "year": 2016,
+      "venue": "IEEE Trans. Parallel Distributed Syst.",
+      "doi": "https://doi.org/10.1109/TPDS.2015.2504985",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/tpds/DienerCANBH16",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Matthias Diener",
+        "Eduardo H. M. Cruz",
+        "Marco A. Z. Alves",
+        "Philippe O. A. Navaux",
+        "Anselm Busse",
+        "Hans-Ulrich Heiss"
+      ]
+    },
+    {
+      "key": "journals/pc/CruzDAPN16",
+      "title": "LAPT: A locality-aware page table for thread and data mapping.",
+      "year": 2016,
+      "venue": "Parallel Comput.",
+      "doi": "https://doi.org/10.1016/J.PARCO.2015.12.001",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/pc/CruzDAPN16",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Eduardo Henrique Molina da Cruz",
+        "Matthias Diener",
+        "Marco A. Z. Alves",
+        "Laércio Lima Pilla",
+        "Philippe O. A. Navaux"
+      ]
+    },
+    {
+      "key": "conf/date/AlvesDSC16",
+      "title": "Large vector extensions inside the HMC.",
+      "year": 2016,
+      "venue": "DATE",
+      "doi": "",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/date/AlvesDSC16",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Marco A. Z. Alves",
+        "Matthias Diener",
+        "Paulo C. Santos 0001",
+        "Luigi Carro"
+      ]
+    },
+    {
+      "key": "journals/jcnc/SilvaA16",
+      "title": "SEMAN: A Novel Secure Middleware for Mobile Ad Hoc Networks.",
+      "year": 2016,
+      "venue": "J. Comput. Networks Commun.",
+      "doi": "https://doi.org/10.1155/2016/3136853",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/jcnc/SilvaA16",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Eduardo da Silva",
+        "Luiz Carlos Pessoa Albini"
+      ]
+    },
+    {
+      "key": "conf/monami/MenegazzoSA15",
+      "title": "A Context-Aware Method Decoupled from Protocol for Adapting Routing Process in DTN.",
+      "year": 2015,
+      "venue": "MONAMI",
+      "doi": "https://doi.org/10.1007/978-3-319-26925-2_11",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/monami/MenegazzoSA15",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Cinara Menegazzo",
+        "Eduardo Jaques Spinosa",
+        "Luiz Carlos Pessoa Albini"
+      ]
+    },
+    {
+      "key": "conf/europar/DienerCAANH15",
+      "title": "Locality and Balance for Communication-Aware Thread Mapping in Multicore Systems.",
+      "year": 2015,
+      "venue": "Euro-Par",
+      "doi": "https://doi.org/10.1007/978-3-662-48096-0_16",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/europar/DienerCAANH15",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Matthias Diener",
+        "Eduardo Henrique Molina da Cruz",
+        "Marco A. Z. Alves",
+        "Mohammad S. Alhakeem",
+        "Philippe Olivier Alexandre Navaux",
+        "Hans-Ulrich Heiß"
+      ]
+    },
+    {
+      "key": "journals/cj/VernizeGA15",
+      "title": "Malicious Nodes Identification for Complex Network Based on Local Views.",
+      "year": 2015,
+      "venue": "Comput. J.",
+      "doi": "https://doi.org/10.1093/COMJNL/BXU086",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/cj/VernizeGA15",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Grazielle Vernize",
+        "André Luiz Pires Guedes",
+        "Luiz Carlos Pessoa Albini"
+      ]
+    },
+    {
+      "key": "conf/memsys/AlvesSDC15",
+      "title": "Opportunities and Challenges of Performing Vector Operations inside the DRAM.",
+      "year": 2015,
+      "venue": "MEMSYS",
+      "doi": "https://doi.org/10.1145/2818950.2818953",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/memsys/AlvesSDC15",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Marco A. Z. Alves",
+        "Paulo C. Santos 0001",
+        "Matthias Diener",
+        "Luigi Carro"
+      ]
+    },
+    {
+      "key": "conf/recosoc/AlvesSDC15",
+      "title": "Reconfigurable Vector Extensions inside the DRAM.",
+      "year": 2015,
+      "venue": "ReCoSoC",
+      "doi": "https://doi.org/10.1109/RECOSOC.2015.7238099",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/recosoc/AlvesSDC15",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Marco A. Z. Alves",
+        "Paulo C. Santos 0001",
+        "Matthias Diener",
+        "Luigi Carro"
+      ]
+    },
+    {
+      "key": "conf/cases/AlvesSMDC15",
+      "title": "Saving memory movements through vector processing in the DRAM.",
+      "year": 2015,
+      "venue": "CASES",
+      "doi": "https://doi.org/10.1109/CASES.2015.7324552",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/cases/AlvesSMDC15",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Marco A. Z. Alves",
+        "Paulo C. Santos 0001",
+        "Francis B. Moreira 0001",
+        "Matthias Diener",
+        "Luigi Carro"
+      ]
+    },
+    {
+      "key": "conf/hpcc/AlvesVDMN15",
+      "title": "SiNUCA: A Validated Micro-Architecture Simulator.",
+      "year": 2015,
+      "venue": "HPCC/CSS/ICESS",
+      "doi": "https://doi.org/10.1109/HPCC-CSS-ICESS.2015.166",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/hpcc/AlvesVDMN15",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Marco A. Z. Alves",
+        "Carlos Villavieja",
+        "Matthias Diener",
+        "Francis Birck Moreira",
+        "Philippe Olivier Alexandre Navaux"
+      ]
+    },
+    {
+      "key": "conf/hpdc/OliveiraPLCNR15",
+      "title": "The Path to Exascale: Code Optimizations and Hardening Solutions Reliability.",
+      "year": 2015,
+      "venue": "FTXS@HPDC",
+      "doi": "https://doi.org/10.1145/2751504.2751510",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/hpdc/OliveiraPLCNR15",
+      "faculty": [
+        "121/1932"
+      ],
+      "authors": [
+        "Daniel Alfonso Gonçalves de Oliveira",
+        "Laércio Lima Pilla",
+        "Caio B. Lunardi",
+        "Luigi Carro",
+        "Philippe O. A. Navaux",
+        "Paolo Rech"
+      ]
+    },
+    {
+      "key": "conf/hpca/TiwariGRMRVOLDN15",
+      "title": "Understanding GPU errors on large-scale HPC systems and the implications for system design and operation.",
+      "year": 2015,
+      "venue": "HPCA",
+      "doi": "https://doi.org/10.1109/HPCA.2015.7056044",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/hpca/TiwariGRMRVOLDN15",
+      "faculty": [
+        "121/1932"
+      ],
+      "authors": [
+        "Devesh Tiwari",
+        "Saurabh Gupta 0002",
+        "James H. Rogers",
+        "Don Maxwell",
+        "Paolo Rech",
+        "Sudharshan S. Vazhkudai",
+        "Daniel Oliveira 0002",
+        "Dave Londo",
+        "Nathan DeBardeleben",
+        "Philippe Olivier Alexandre Navaux",
+        "Luigi Carro",
+        "Arthur S. Bland"
+      ]
+    },
+    {
+      "key": "journals/jpdc/CruzDAN14",
+      "title": "Dynamic thread mapping of shared memory applications by exploiting cache coherence protocols.",
+      "year": 2014,
+      "venue": "J. Parallel Distributed Comput.",
+      "doi": "https://doi.org/10.1016/J.JPDC.2013.11.006",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/jpdc/CruzDAN14",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Eduardo Henrique Molina da Cruz",
+        "Matthias Diener",
+        "Marco A. Z. Alves",
+        "Philippe Olivier Alexandre Navaux"
+      ]
+    },
+    {
+      "key": "conf/dft/OliveiraRPNC14",
+      "title": "GPGPUs ECC efficiency and efficacy.",
+      "year": 2014,
+      "venue": "DFT",
+      "doi": "https://doi.org/10.1109/DFT.2014.6962085",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/dft/OliveiraRPNC14",
+      "faculty": [
+        "121/1932"
+      ],
+      "authors": [
+        "Daniel A. G. de Oliveira",
+        "Paolo Rech",
+        "Laércio Lima Pilla",
+        "Philippe Olivier Alexandre Navaux",
+        "Luigi Carro"
+      ]
+    },
+    {
+      "key": "journals/jnca/SilvaA14",
+      "title": "Middleware proposals for mobile ad hoc networks.",
+      "year": 2014,
+      "venue": "J. Netw. Comput. Appl.",
+      "doi": "https://doi.org/10.1016/J.JNCA.2014.04.010",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/jnca/SilvaA14",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Eduardo da Silva",
+        "Luiz Carlos Pessoa Albini"
+      ]
+    },
+    {
+      "key": "conf/sbac-pad/CruzDAPN14",
+      "title": "Optimizing Memory Locality Using a Locality-Aware Page Table.",
+      "year": 2014,
+      "venue": "SBAC-PAD",
+      "doi": "https://doi.org/10.1109/SBAC-PAD.2014.22",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/sbac-pad/CruzDAPN14",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Eduardo Henrique Molina da Cruz",
+        "Matthias Diener",
+        "Marco A. Z. Alves",
+        "Laércio Lima Pilla",
+        "Philippe Olivier Alexandre Navaux"
+      ]
+    },
+    {
+      "key": "conf/sbac-pad/MoreiraAK14",
+      "title": "Profiling and Reducing Micro-Architecture Bottlenecks at the Hardware Level.",
+      "year": 2014,
+      "venue": "SBAC-PAD",
+      "doi": "https://doi.org/10.1109/SBAC-PAD.2014.19",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/sbac-pad/MoreiraAK14",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Francis B. Moreira 0001",
+        "Marco A. Z. Alves",
+        "Israel Koren"
+      ]
+    },
+    {
+      "key": "conf/dsn/OliveiraLPRNC14",
+      "title": "Radiation Sensitivity of High Performance Computing Applications on Kepler-Based GPGPUs.",
+      "year": 2014,
+      "venue": "DSN",
+      "doi": "https://doi.org/10.1109/DSN.2014.75",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/dsn/OliveiraLPRNC14",
+      "faculty": [
+        "121/1932"
+      ],
+      "authors": [
+        "Daniel A. G. de Oliveira",
+        "Caio B. Lunardi",
+        "Laércio Lima Pilla",
+        "Paolo Rech",
+        "Philippe Olivier Alexandre Navaux",
+        "Luigi Carro"
+      ]
+    },
+    {
+      "key": "conf/sbac-pad/AlvesVDN13",
+      "title": "Energy Efficient Last Level Caches via Last Read/Write Prediction.",
+      "year": 2013,
+      "venue": "SBAC-PAD",
+      "doi": "https://doi.org/10.1109/SBAC-PAD.2013.12",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/sbac-pad/AlvesVDN13",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Marco A. Z. Alves",
+        "Carlos Villavieja",
+        "Matthias Diener",
+        "Philippe Olivier Alexandre Navaux"
+      ]
+    },
+    {
+      "key": "conf/wimob/SilvaA13",
+      "title": "Towards a fully self-organized identity-based key management system for MANETs.",
+      "year": 2013,
+      "venue": "WiMob",
+      "doi": "https://doi.org/10.1109/WIMOB.2013.6673435",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/wimob/SilvaA13",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Eduardo da Silva",
+        "Luiz Carlos Pessoa Albini"
+      ]
+    },
+    {
+      "key": "journals/rita/SilvaAL13",
+      "title": "Uma Avaliação do Esquema de Gerenciamento de Chave Baseado em Identidade Identity Key Management.",
+      "year": 2013,
+      "venue": "RITA",
+      "doi": "https://doi.org/10.22456/2175-2745.28371",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/rita/SilvaAL13",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Eduardo da Silva",
+        "Luiz Carlos Pessoa Albini",
+        "Murilo W. S. Lima"
+      ]
+    },
+    {
+      "key": "conf/ndt/MisaghiSA12",
+      "title": "Distributed Self-organized Trust Management for Mobile Ad Hoc Networks.",
+      "year": 2012,
+      "venue": "NDT (1)",
+      "doi": "https://doi.org/10.1007/978-3-642-30507-8_43",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/ndt/MisaghiSA12",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Mehran Misaghi",
+        "Eduardo da Silva",
+        "Luiz Carlos Pessoa Albini"
+      ]
+    },
+    {
+      "key": "conf/sbac-pad/AlvesKENVNP12",
+      "title": "Energy Savings via Dead Sub-Block Prediction.",
+      "year": 2012,
+      "venue": "SBAC-PAD",
+      "doi": "https://doi.org/10.1109/SBAC-PAD.2012.30",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/sbac-pad/AlvesKENVNP12",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Marco A. Z. Alves",
+        "Khubaib",
+        "Eiman Ebrahimi",
+        "Veynu Narasiman",
+        "Carlos Villavieja",
+        "Philippe Olivier Alexandre Navaux",
+        "Yale N. Patt"
+      ]
+    },
+    {
+      "key": "conf/icppw/PadoinOVN12",
+      "title": "Evaluating Performance and Energy on ARM-based Clusters for High Performance Computing.",
+      "year": 2012,
+      "venue": "ICPP Workshops",
+      "doi": "https://doi.org/10.1109/ICPPW.2012.21",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/icppw/PadoinOVN12",
+      "faculty": [
+        "121/1932"
+      ],
+      "authors": [
+        "Edson L. Padoin",
+        "Daniel A. G. de Oliveira",
+        "Pedro Velho",
+        "Philippe Olivier Alexandre Navaux"
+      ]
+    },
+    {
+      "key": "journals/ijnc/CruzACNRM12",
+      "title": "Memory-aware Thread and Data Mapping for Hierarchical Multi-core Platforms.",
+      "year": 2012,
+      "venue": "Int. J. Netw. Comput.",
+      "doi": "",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/ijnc/CruzACNRM12",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Eduardo Henrique Molina da Cruz",
+        "Marco Antonio Zanata Alves",
+        "Alexandre Carissimi",
+        "Philippe Olivier Alexandre Navaux",
+        "Christiane Pousa Ribeiro",
+        "Jean-François Méhaut"
+      ]
+    },
+    {
+      "key": "conf/monami/SilvaSA11",
+      "title": "Resisting to False Identities Attacks to the Public-Key Management System for Wireless Ad Hoc Networks.",
+      "year": 2012,
+      "venue": "MONAMI",
+      "doi": "https://doi.org/10.1007/978-3-642-30422-4_25",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/monami/SilvaSA11",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Eduardo da Silva",
+        "Renan Fischer e Silva",
+        "Luiz Carlos Pessoa Albini"
+      ]
+    },
+    {
+      "key": "journals/jdim/SilvaMA12",
+      "title": "True: A Trust Evaluation Service for Mobile Ad Hoc Networks Resistant to Malicious Attacks.",
+      "year": 2012,
+      "venue": "J. Digit. Inf. Manag.",
+      "doi": "",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/jdim/SilvaMA12",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Eduardo da Silva",
+        "Mehran Misaghi",
+        "Luiz Carlos Pessoa Albini"
+      ]
+    },
+    {
+      "key": "journals/csur/DuarteZA11",
+      "title": "A survey of comparison-based system-level diagnosis.",
+      "year": 2011,
+      "venue": "ACM Comput. Surv.",
+      "doi": "https://doi.org/10.1145/1922649.1922659",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/csur/DuarteZA11",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Elias P. Duarte Jr.",
+        "Roverli Pereira Ziwich",
+        "Luiz Carlos Pessoa Albini"
+      ]
+    },
+    {
+      "key": "journals/ijrc/RutzigBMAFMNC11",
+      "title": "Boosting Parallel Applications Performance on Applying DIM Technique in a Multiprocessing Environment.",
+      "year": 2011,
+      "venue": "Int. J. Reconfigurable Comput.",
+      "doi": "https://doi.org/10.1155/2011/546962",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/ijrc/RutzigBMAFMNC11",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Mateus B. Rutzig",
+        "Antonio Carlos Schneider Beck",
+        "Felipe Lopes Madruga",
+        "Marco A. Z. Alves",
+        "Henrique C. Freitas",
+        "Nicolas Maillard",
+        "Philippe Olivier Alexandre Navaux",
+        "Luigi Carro"
+      ]
+    },
+    {
+      "key": "journals/ppl/AlvesFN11",
+      "title": "High Latency and Contention on Shared L2-Cache for Many-Core Architectures.",
+      "year": 2011,
+      "venue": "Parallel Process. Lett.",
+      "doi": "https://doi.org/10.1142/S0129626411000096",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/ppl/AlvesFN11",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Marco A. Z. Alves",
+        "Henrique C. Freitas",
+        "Philippe Olivier Alexandre Navaux"
+      ]
+    },
+    {
+      "key": "journals/wc/NogueiraSSA11",
+      "title": "Survivable key management on WANETs.",
+      "year": 2011,
+      "venue": "IEEE Wirel. Commun.",
+      "doi": "https://doi.org/10.1109/MWC.2011.6108337",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/wc/NogueiraSSA11",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Michele Nogueira",
+        "Eduardo da Silva",
+        "Aldri Luiz dos Santos",
+        "Luiz Carlos Pessoa Albini"
+      ]
+    },
+    {
+      "key": "conf/ipps/CruzACNRM11",
+      "title": "Using Memory Access Traces to Map Threads and Data on Hierarchical Multi-core Platforms.",
+      "year": 2011,
+      "venue": "IPDPS Workshops",
+      "doi": "https://doi.org/10.1109/IPDPS.2011.197",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/ipps/CruzACNRM11",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Eduardo Henrique Molina da Cruz",
+        "Marco Antonio Zanata Alves",
+        "Alexandre Carissimi",
+        "Philippe Olivier Alexandre Navaux",
+        "Christiane Pousa Ribeiro",
+        "Jean-François Méhaut"
+      ]
+    },
+    {
+      "key": "conf/hpcc/DienerMRASNH10",
+      "title": "Evaluating Thread Placement Based on Memory Access Patterns for Multi-core Processors.",
+      "year": 2010,
+      "venue": "HPCC",
+      "doi": "https://doi.org/10.1109/HPCC.2010.114",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/hpcc/DienerMRASNH10",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Matthias Diener",
+        "Felipe Lopes Madruga",
+        "Eduardo Rocha Rodrigues",
+        "Marco A. Z. Alves",
+        "Jörg Schneider 0001",
+        "Philippe Olivier Alexandre Navaux",
+        "Hans-Ulrich Heiss"
+      ]
+    },
+    {
+      "key": "conf/pdp/FreitasSAN10",
+      "title": "Impact of Parallel Workloads on NoC Architecture Design.",
+      "year": 2010,
+      "venue": "PDP",
+      "doi": "https://doi.org/10.1109/PDP.2010.53",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/pdp/FreitasSAN10",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Henrique Cota de Freitas",
+        "Lucas Mello Schnorr",
+        "Marco Antonio Zanata Alves",
+        "Philippe Olivier Alexandre Navaux"
+      ]
+    },
+    {
+      "key": "conf/ipps/RutzigMAFBMNC10",
+      "title": "TLP and ILP exploitation through a reconfigurable multiprocessor system.",
+      "year": 2010,
+      "venue": "IPDPS Workshops",
+      "doi": "https://doi.org/10.1109/IPDPSW.2010.5470743",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/ipps/RutzigMAFBMNC10",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Mateus B. Rutzig",
+        "Felipe Lopes Madruga",
+        "Marco A. Z. Alves",
+        "Henrique Cota de Freitas",
+        "Antonio Carlos Schneider Beck",
+        "Nicolas Maillard",
+        "Philippe Olivier Alexandre Navaux",
+        "Luigi Carro"
+      ]
+    },
+    {
+      "key": "conf/pdpta/BrawermanAP09",
+      "title": "A Hierarchical Adaptive Distributed Membership Algorithm.",
+      "year": 2009,
+      "venue": "PDPTA",
+      "doi": "",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/pdpta/BrawermanAP09",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Alessandro Brawerman",
+        "Luiz Carlos Pessoa Albini",
+        "Mauricio Perretto"
+      ]
+    },
+    {
+      "key": "conf/lanoms/DuarteABG09",
+      "title": "A Hierarquical Distributed Fault Diagnosis Algorithm Based on Clusters with Detours.",
+      "year": 2009,
+      "venue": "LANOMS",
+      "doi": "https://doi.org/10.1109/LANOMS.2009.5338797",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/lanoms/DuarteABG09",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Elias P. Duarte Jr.",
+        "Luiz Carlos Pessoa Albini",
+        "Alessandro Brawerman",
+        "André Luiz Pires Guedes"
+      ]
+    },
+    {
+      "key": "conf/icete/SilvaSLA08",
+      "title": "Analyzing the Effectiveness of the Self-organized Public-Key Management System on MANETs under the Lack of Cooperation and the Impersonation Attacks.",
+      "year": 2009,
+      "venue": "ICETE (Selected Papers)",
+      "doi": "https://doi.org/10.1007/978-3-642-05197-5_12",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/icete/SilvaSLA08",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Eduardo da Silva",
+        "Aldri Luiz dos Santos",
+        "Michele Nogueira Lima",
+        "Luiz Carlos Pessoa Albini"
+      ]
+    },
+    {
+      "key": "conf/winsys/BannackA09",
+      "title": "Applying Load Balance to Reduce the Energy Consumption of the Virtual Routing Protocol.",
+      "year": 2009,
+      "venue": "WINSYS",
+      "doi": "",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/winsys/BannackA09",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Angelo Bannack",
+        "Luiz Carlos Pessoa Albini"
+      ]
+    },
+    {
+      "key": "conf/iscas/FreitasMAN09",
+      "title": "Design of Interleaved Multithreading for Network Processors on Chip.",
+      "year": 2009,
+      "venue": "ISCAS",
+      "doi": "https://doi.org/10.1109/ISCAS.2009.5118237",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/iscas/FreitasMAN09",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Henrique C. Freitas",
+        "Felipe Lopes Madruga",
+        "Marco A. Z. Alves",
+        "Philippe Olivier Alexandre Navaux"
+      ]
+    },
+    {
+      "key": "conf/nocs/FreitasASN09",
+      "title": "Performance Evaluation of NoC Architectures for Parallel Workloads.",
+      "year": 2009,
+      "venue": "NOCS",
+      "doi": "https://doi.org/10.1109/NOCS.2009.5071450",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/nocs/FreitasASN09",
+      "faculty": [
+        "47/7939"
+      ],
+      "authors": [
+        "Henrique C. Freitas",
+        "Marco A. Z. Alves",
+        "Lucas Mello Schnorr",
+        "Philippe Olivier Alexandre Navaux"
+      ]
+    },
+    {
+      "key": "conf/secrypt/SilvaSA09",
+      "title": "Resisting Impersonation Attacks in Chaining-based Public-Key Management on Manets - The Virtual Public-key Management.",
+      "year": 2009,
+      "venue": "SECRYPT",
+      "doi": "",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/secrypt/SilvaSA09",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Renan Fischer e Silva",
+        "Eduardo da Silva",
+        "Luiz Carlos Pessoa Albini"
+      ]
+    },
+    {
+      "key": "conf/im/LimaPSSA09",
+      "title": "Survivable keying for wireless ad hoc networks.",
+      "year": 2009,
+      "venue": "Integrated Network Management",
+      "doi": "https://doi.org/10.1109/INM.2009.5188868",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/im/LimaPSSA09",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Michele Nogueira Lima",
+        "Guy Pujolle",
+        "Eduardo da Silva",
+        "Aldri L. dos Santos",
+        "Luiz Carlos Pessoa Albini"
+      ]
+    },
+    {
+      "key": "journals/wc/SilvaSAL08",
+      "title": "Identity-based key management in mobile ad hoc networks: techniques and applications.",
+      "year": 2008,
+      "venue": "IEEE Wirel. Commun.",
+      "doi": "https://doi.org/10.1109/MWC.2008.4653131",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/wc/SilvaSAL08",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Eduardo da Silva",
+        "Aldri Luiz dos Santos",
+        "Luiz Carlos Pessoa Albini",
+        "Michele Nogueira Lima"
+      ]
+    },
+    {
+      "key": "conf/cscwd/ReinhardtLTAS08",
+      "title": "Multi Agent Systems for design team assembly and knowledge exchange.",
+      "year": 2008,
+      "venue": "CSCWD",
+      "doi": "https://doi.org/10.1109/CSCWD.2008.4537006",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/cscwd/ReinhardtLTAS08",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Joel Reinhardt",
+        "Gustavo Giménez Lugo",
+        "Cesar Augusto Tacla",
+        "Luiz Carlos Pessoa Albini",
+        "Jaime Simão Sichman"
+      ]
+    },
+    {
+      "key": "conf/secrypt/SilvaSAL08",
+      "title": "Quantifying Misbehaviour Attacks Against the Self-Organized Public Key Management on Manets.",
+      "year": 2008,
+      "venue": "SECRYPT",
+      "doi": "",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/secrypt/SilvaSAL08",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Eduardo da Silva",
+        "Aldri Luiz dos Santos",
+        "Luiz Carlos Pessoa Albini",
+        "Michele Nogueira Lima"
+      ]
+    },
+    {
+      "key": "conf/ccnc/BrawermanA08",
+      "title": "Towards a User Identification Framework for Mobile Devices.",
+      "year": 2008,
+      "venue": "CCNC",
+      "doi": "https://doi.org/10.1109/CCNC08.2007.67",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/ccnc/BrawermanA08",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Alessandro Brawerman",
+        "Luiz Carlos Pessoa Albini"
+      ]
+    },
+    {
+      "key": "conf/iswpc/AlbiniBLCM08",
+      "title": "Virtual structure effects in two hybrid routing protocols for ad hoc networks.",
+      "year": 2008,
+      "venue": "ISWPC",
+      "doi": "https://doi.org/10.1109/ISWPC.2008.4556245",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/iswpc/AlbiniBLCM08",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Luiz Carlos Pessoa Albini",
+        "Alessandro Brawerman",
+        "Michele Nogueira Lima",
+        "Stefano Chessa",
+        "Piero Maestrini"
+      ]
+    },
+    {
+      "key": "journals/jnsm/AlbiniCCM06",
+      "title": "Reliable Routing in Wireless Ad Hoc Networks: The Virtual Routing Protocol.",
+      "year": 2006,
+      "venue": "J. Netw. Syst. Manag.",
+      "doi": "https://doi.org/10.1007/S10922-006-9035-8",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/jnsm/AlbiniCCM06",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Luiz Carlos Pessoa Albini",
+        "Antonio Caruso 0001",
+        "Stefano Chessa",
+        "Piero Maestrini"
+      ]
+    },
+    {
+      "key": "journals/jbcs/AlbiniDZ05",
+      "title": "A Generalized Model for Distributed Comparison-Based System-Level Diagnosis.",
+      "year": 2005,
+      "venue": "J. Braz. Comput. Soc.",
+      "doi": "https://doi.org/10.1007/BF03192365",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/jbcs/AlbiniDZ05",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Luiz Carlos Pessoa Albini",
+        "Elias Procópio Duarte Jr.",
+        "Roverli Pereira Ziwich"
+      ]
+    },
+    {
+      "key": "conf/icpads/ZiwichDA05",
+      "title": "Distributed Integrity Checking for Systems with Replicated Data.",
+      "year": 2005,
+      "venue": "ICPADS (1)",
+      "doi": "https://doi.org/10.1109/ICPADS.2005.130",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/icpads/ZiwichDA05",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Roverli Pereira Ziwich",
+        "Elias Procópio Duarte Jr.",
+        "Luiz Carlos Pessoa Albini"
+      ]
+    },
+    {
+      "key": "journals/cj/AlbiniCM04",
+      "title": "Diagnosis of Symmetric Graphs Under the BGM Model.",
+      "year": 2004,
+      "venue": "Comput. J.",
+      "doi": "https://doi.org/10.1093/COMJNL/47.1.85",
+      "kind": "article",
+      "url": "https://dblp.org/rec/journals/cj/AlbiniCM04",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Luiz Carlos Pessoa Albini",
+        "Stefano Chessa",
+        "Piero Maestrini"
+      ]
+    },
+    {
+      "key": "phd/it/Albini04",
+      "title": "Reliable routing in wireless ad hoc networks.",
+      "year": 2004,
+      "venue": "",
+      "doi": "",
+      "kind": "phdthesis",
+      "url": "https://dblp.org/rec/phd/it/Albini04",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Luiz Carlos Pessoa Albini"
+      ]
+    },
+    {
+      "key": "conf/ladc/CarusoAM03",
+      "title": "A New Diagnosis Algorithm for Regular Interconnected Structures.",
+      "year": 2003,
+      "venue": "LADC",
+      "doi": "https://doi.org/10.1007/978-3-540-45214-0_20",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/ladc/CarusoAM03",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Antonio Caruso 0001",
+        "Luiz Carlos Pessoa Albini",
+        "Piero Maestrini"
+      ]
+    },
+    {
+      "key": "conf/latw/AlbiniDGFLP01",
+      "title": "Generalized Distributed Comparison-Based System-Level Diagnosis.",
+      "year": 2001,
+      "venue": "LATW",
+      "doi": "",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/latw/AlbiniDGFLP01",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Luiz Carlos Pessoa Albini",
+        "Elias P. Duarte Jr."
+      ]
+    },
+    {
+      "key": "conf/icpads/DuarteBA00",
+      "title": "An Algorithm for Distributed Hierarchical Diagnosis of Dynamic Fault and Repair Events.",
+      "year": 2000,
+      "venue": "ICPADS",
+      "doi": "https://doi.org/10.1109/ICPADS.2000.857711",
+      "kind": "inproceedings",
+      "url": "https://dblp.org/rec/conf/icpads/DuarteBA00",
+      "faculty": [
+        "78/5871"
+      ],
+      "authors": [
+        "Elias Procópio Duarte Jr.",
+        "Alessandro Brawerman",
+        "Luiz Carlos Pessoa Albini"
+      ]
+    }
+  ]
+}
