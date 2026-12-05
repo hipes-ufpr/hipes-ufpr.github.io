@@ -1,0 +1,1 @@
+<div class="faculty-contact-grid">{{ range .Site.Data.people }}<section class="tile faculty-contact"><h3>{{ .name }}</h3><p>{{ index . $.Site.Language.Lang }}</p><a href="mailto:{{ .email }}">{{ .email }}</a><a class="profile-link" href="{{ .url }}">{{ if eq $.Site.Language.Lang "en" }}Personal website{{ else }}Página pessoal{{ end }} ↗</a></section>{{ end }}</div>

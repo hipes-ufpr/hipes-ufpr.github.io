@@ -1,0 +1,23 @@
+[
+  {
+    "name": "SiNUCA3",
+    "url": "https://github.com/hipes-ufpr/SiNUCA3",
+    "tag": "OPEN SOURCE",
+    "pt": "Simulador microarquitetural de caches não uniformes.",
+    "en": "Microarchitectural simulator of non-uniform cache architectures."
+  },
+  {
+    "name": "SiNUCA3 Docs",
+    "url": "https://github.com/hipes-ufpr/SiNUCA3-docs",
+    "tag": "OPEN SOURCE",
+    "pt": "Documentação do simulador.",
+    "en": "Simulator documentation."
+  },
+  {
+    "name": "bk-SMTBench",
+    "url": "https://github.com/hipes-ufpr/bk-SMTBench",
+    "tag": "OPEN SOURCE",
+    "pt": "Benchmark para avaliar SMT.",
+    "en": "Benchmark for evaluating SMT."
+  }
+]

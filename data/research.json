@@ -1,0 +1,51 @@
+[
+  {
+    "name": "Arquitetura de computadores",
+    "pt": "Processadores, microarquitetura, sistemas embarcados e simulação.",
+    "en": "Processors, microarchitecture, embedded systems and simulation.",
+    "tag": "01",
+    "name_en": "Computer architecture"
+  },
+  {
+    "name": "Memória e processamento em memória",
+    "pt": "Caches, DRAM, PIM e processamento próximo aos dados.",
+    "en": "Caches, DRAM, PIM and near-data processing.",
+    "tag": "02",
+    "name_en": "Memory and near-data processing"
+  },
+  {
+    "name": "Computação de alto desempenho",
+    "pt": "Paralelismo, aceleradores, GPUs e sistemas heterogêneos.",
+    "en": "Parallelism, accelerators, GPUs and heterogeneous systems.",
+    "tag": "03",
+    "name_en": "High-performance computing"
+  },
+  {
+    "name": "Confiabilidade e compiladores",
+    "pt": "Tolerância a falhas, otimização e suporte de software.",
+    "en": "Fault tolerance, optimization and software support.",
+    "tag": "04",
+    "name_en": "Reliability and compilers"
+  },
+  {
+    "name": "Segurança e criptografia",
+    "pt": "Proteção de sistemas, protocolos e segurança de redes.",
+    "en": "System protection, protocols and network security.",
+    "tag": "05",
+    "name_en": "Security and cryptography"
+  },
+  {
+    "name": "Redes e IoT",
+    "pt": "Comunicação eficiente, redes de computadores e dispositivos conectados.",
+    "en": "Efficient communication, computer networks and connected devices.",
+    "tag": "06",
+    "name_en": "Networks and IoT"
+  },
+  {
+    "name": "Banco de dados e ciência de dados",
+    "name_en": "Databases and data science",
+    "pt": "Processamento de consultas, sistemas analíticos e integração entre dados e hardware.",
+    "en": "Query processing, analytical systems and data–hardware integration.",
+    "tag": "07"
+  }
+]

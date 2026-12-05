@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Marco Antonio Zanata Alves",
+    "url": "https://mazalves.github.io/",
+    "tag": "MA",
+    "pt": "Arquitetura, HPC e memória",
+    "en": "Architecture, HPC and memory",
+    "photo": "img/people/marco.webp",
+    "email": "mazalves@inf.ufpr.br"
+  },
+  {
+    "name": "Luiz Carlos Pessoa Albini",
+    "url": "https://www.inf.ufpr.br/albini/",
+    "tag": "LA",
+    "pt": "Segurança, redes e IoT",
+    "en": "Security, networks and IoT",
+    "photo": "img/people/albini.webp",
+    "email": "albini@inf.ufpr.br"
+  },
+  {
+    "name": "Daniel Alfonso Gonçalves de Oliveira",
+    "url": "https://www.inf.ufpr.br/dagoliveira/",
+    "tag": "DO",
+    "pt": "Confiabilidade, compiladores e HPC",
+    "en": "Reliability, compilers and HPC",
+    "photo": "img/people/daniel.webp",
+    "email": "dagoliveira@inf.ufpr.br"
+  },
+  {
+    "name": "Simone Dominico",
+    "url": "https://www.inf.ufpr.br/simone/",
+    "tag": "SD",
+    "pt": "Banco de dados, HPC e ciência de dados",
+    "en": "Databases, HPC and data science",
+    "photo": "img/people/simone.webp",
+    "email": "simone@inf.ufpr.br"
+  }
+]

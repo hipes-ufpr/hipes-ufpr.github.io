@@ -1,0 +1,82 @@
+baseURL = "https://hipes-ufpr.github.io/"
+title = "HiPES · UFPR"
+defaultContentLanguage = "pt"
+defaultContentLanguageInSubdir = false
+disableKinds = ["taxonomy", "term"]
+[languages.pt]
+  languageName = "PT"
+  languageCode = "pt-BR"
+  contentDir = "content/pt"
+  weight = 1
+[languages.en]
+  languageName = "EN"
+  languageCode = "en"
+  contentDir = "content/en"
+  weight = 2
+[[languages.pt.menus.main]]
+name = "Início"
+pageRef = "/"
+weight = 1
+[[languages.pt.menus.main]]
+name = "Pesquisa"
+pageRef = "/research"
+weight = 2
+[[languages.pt.menus.main]]
+name = "Pessoas"
+pageRef = "/people"
+weight = 3
+[[languages.pt.menus.main]]
+name = "Publicações"
+pageRef = "/publications"
+weight = 4
+[[languages.pt.menus.main]]
+name = "Software"
+pageRef = "/software"
+weight = 5
+[[languages.pt.menus.main]]
+name = "Extensão"
+pageRef = "/outreach"
+weight = 6
+[[languages.pt.menus.main]]
+name = "Faça parte"
+pageRef = "/join"
+weight = 7
+[[languages.pt.menus.main]]
+name = "Contato"
+pageRef = "/contact"
+weight = 8
+[[languages.en.menus.main]]
+name = "Home"
+pageRef = "/"
+weight = 1
+[[languages.en.menus.main]]
+name = "Research"
+pageRef = "/research"
+weight = 2
+[[languages.en.menus.main]]
+name = "People"
+pageRef = "/people"
+weight = 3
+[[languages.en.menus.main]]
+name = "Publications"
+pageRef = "/publications"
+weight = 4
+[[languages.en.menus.main]]
+name = "Software"
+pageRef = "/software"
+weight = 5
+[[languages.en.menus.main]]
+name = "Outreach"
+pageRef = "/outreach"
+weight = 6
+[[languages.en.menus.main]]
+name = "Join us"
+pageRef = "/join"
+weight = 7
+[[languages.en.menus.main]]
+name = "Contact"
+pageRef = "/contact"
+weight = 8
+
+[markup.goldmark.renderer]
+unsafe = true
