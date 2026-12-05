@@ -1,0 +1,62 @@
+{
+  "pt": {
+    "home": {
+      "title": "HiPES – Arquitetura de Computadores e HPC – UFPR",
+      "description": "Grupo de pesquisa da UFPR em arquitetura de computadores, computação de alto desempenho, sistemas de memória, bancos de dados e segurança."
+    },
+    "research": {
+      "title": "Pesquisa em Arquitetura de Computadores, HPC e Segurança – HiPES",
+      "description": "Conheça as linhas de pesquisa do HiPES: processadores, PIM, sistemas de memória, GPUs, bancos de dados, compiladores, redes e segurança."
+    },
+    "people": {
+      "title": "Pesquisadores em Computação – HiPES UFPR",
+      "description": "Conheça os docentes do HiPES na UFPR: Marco Antonio Zanata Alves, Luiz Carlos Pessoa Albini, Daniel Alfonso Gonçalves de Oliveira e Simone Dominico."
+    },
+    "publications": {
+      "title": "Publicações Científicas em Arquitetura de Computadores e HPC – HiPES",
+      "description": "Consulte artigos científicos dos docentes do HiPES, atualizados automaticamente pelo DBLP, com filtros por pesquisador, ano e tipo de publicação."
+    },
+    "software": {
+      "title": "Simuladores, Benchmarks e Software Científico – HiPES",
+      "description": "Explore os artefatos científicos e repositórios abertos do HiPES, incluindo simuladores de arquitetura de computadores e benchmarks."
+    },
+    "join": {
+      "title": "Iniciação Científica, Mestrado e Doutorado em Computação – HiPES",
+      "description": "Conheça possibilidades de iniciação científica, TCC, mestrado, doutorado e colaboração em sistemas computacionais no HiPES da UFPR."
+    },
+    "contact": {
+      "title": "Laboratório HiPES – Departamento de Informática – UFPR",
+      "description": "Encontre o laboratório HiPES no Centro Politécnico da UFPR, em Curitiba, e consulte os contatos dos docentes e o mapa do Departamento de Informática."
+    }
+  },
+  "en": {
+    "home": {
+      "title": "HiPES – Computer Architecture and HPC – UFPR",
+      "description": "UFPR research group studying computer architecture, high-performance computing, memory systems, databases and computer security in Brazil."
+    },
+    "research": {
+      "title": "Computer Architecture, HPC and Security Research – HiPES",
+      "description": "Explore HiPES research in processors, processing-in-memory, memory systems, GPUs, databases, compilers, networking and security."
+    },
+    "people": {
+      "title": "Computer Science Researchers – HiPES UFPR",
+      "description": "Meet HiPES faculty at UFPR: Marco Antonio Zanata Alves, Luiz Carlos Pessoa Albini, Daniel Alfonso Gonçalves de Oliveira and Simone Dominico."
+    },
+    "publications": {
+      "title": "Scientific Publications in Computer Architecture and HPC – HiPES",
+      "description": "Browse HiPES faculty publications automatically retrieved from DBLP, with filters by researcher, year and publication type."
+    },
+    "software": {
+      "title": "Simulators, Benchmarks and Research Software – HiPES",
+      "description": "Explore open research artifacts and software repositories from HiPES, including computer architecture simulators and benchmarks."
+    },
+    "join": {
+      "title": "Undergraduate Research, MSc and PhD Opportunities – HiPES",
+      "description": "Explore undergraduate research, graduate studies and research collaboration opportunities in computing systems at HiPES, UFPR, Brazil."
+    },
+    "contact": {
+      "title": "HiPES Laboratory – Department of Informatics – UFPR",
+      "description": "Find the HiPES laboratory at UFPR in Curitiba, Brazil, with faculty contacts and a map of the Department of Informatics."
+    }
+  }
+}

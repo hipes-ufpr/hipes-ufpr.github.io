@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hipes-ufpr.github.io/sitemap.xml

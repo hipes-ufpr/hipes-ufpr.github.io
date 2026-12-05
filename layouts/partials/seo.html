@@ -1,0 +1,32 @@
+{{- $lang := .Language.Lang -}}
+{{- $key := .Section -}}{{ if .IsHome }}{{ $key = "home" }}{{ end }}
+{{- $entry := index (index .Site.Data.seo $lang) $key | default dict -}}
+{{- $title := .Params.seo_title | default $entry.title | default (printf "%s · HiPES UFPR" .Title) -}}
+{{- $desc := .Description | default $entry.description | default .Site.Title -}}
+{{- $image := "img/social-hipes.jpg" | absURL -}}
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $desc }}">
+<link rel="canonical" href="{{ .Permalink }}">
+{{ range .AllTranslations }}<link rel="alternate" hreflang="{{ .Language.LanguageCode }}" href="{{ .Permalink }}">{{ end }}
+{{ range .AllTranslations }}{{ if eq .Language.Lang "pt" }}<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">{{ end }}{{ end }}
+<link rel="icon" href="{{ "img/favicon.png" | relURL }}" type="image/png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HiPES · UFPR">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:locale" content="{{ if eq $lang "pt" }}pt_BR{{ else }}en_US{{ end }}">
+<meta property="og:locale:alternate" content="{{ if eq $lang "pt" }}en_US{{ else }}pt_BR{{ end }}">
+<meta property="og:image" content="{{ $image }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ $title }}">
+<meta name="twitter:description" content="{{ $desc }}">
+<meta name="twitter:image" content="{{ $image }}">
+{{ if .IsHome }}
+{{ $members := slice }}
+{{ range .Site.Data.people }}{{ $members = $members | append (dict "@type" "Person" "name" .name "url" .url "sameAs" (slice (printf "https://dblp.org/pid/%s.html" .dblp_pid))) }}{{ end }}
+{{ $org := dict "@context" "https://schema.org" "@type" "ResearchOrganization" "@id" (printf "%s#hipes" .Site.BaseURL) "name" "High Performance and Efficient Systems" "alternateName" "HiPES" "url" .Site.BaseURL "logo" ("img/logo-light.png" | absURL) "description" $desc "email" "hipes@inf.ufpr.br" "parentOrganization" (dict "@type" "CollegeOrUniversity" "name" "Universidade Federal do Paraná" "url" "https://ufpr.br/") "sameAs" (slice "https://web.inf.ufpr.br/hipes/" "https://github.com/hipes-ufpr") "member" $members }}
+<script type="application/ld+json">{{ $org | jsonify | safeJS }}</script>
+{{ end }}
