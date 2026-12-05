@@ -1,0 +1,14 @@
+/* HiPES publication search — independent of the global stylesheet. */
+.pub-filter-panel{background:#fff;border:1px solid #e0dcd3;border-top:3px solid #ffca08;border-radius:10px;padding:20px 24px;margin:24px 0 32px;box-shadow:0 3px 12px #20202008;max-width:100%}
+.pub-filter-panel[hidden],.pub-entry[hidden],.pub-year[hidden]{display:none!important}
+.pub-filter-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px;color:#202020;font-size:17px}
+#pub-reset{font:inherit;font-size:13px;font-weight:650;color:#765900;background:#faf9f6;border:1px solid #e0dcd3;border-radius:6px;padding:7px 12px;cursor:pointer;white-space:nowrap}
+#pub-reset:hover{background:#fff4c7;border-color:#d5ab00}
+.pub-filter-panel .pub-filters{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1.45fr) minmax(95px,.55fr) minmax(0,1fr);gap:14px;margin:0;align-items:end}
+.pub-filter-panel label{display:block;font-size:13px;font-weight:650;color:#45423d;min-width:0}
+.pub-filter-panel input,.pub-filter-panel select{display:block;width:100%;min-width:0;height:44px;margin-top:6px;padding:0 12px;border:1px solid #d5d0c6;border-radius:6px;background:#faf9f6;color:#202020;font:400 14px/1.4 system-ui,sans-serif;box-sizing:border-box}
+.pub-filter-panel select{padding-right:8px;cursor:pointer}
+.pub-filter-panel input:focus,.pub-filter-panel select:focus,#pub-reset:focus-visible{outline:2px solid #d5a900;outline-offset:2px;border-color:#d5a900}
+.pub-filter-panel #pub-count{font-size:13px;color:#625e54;margin:16px 0 0;padding-top:12px;border-top:1px solid #eeeae2;max-width:none}
+@media(max-width:900px){.pub-filter-panel .pub-filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.pub-filter-panel{padding:16px}.pub-filter-panel .pub-filters{grid-template-columns:minmax(0,1fr)}.pub-filter-heading{font-size:15px}}
